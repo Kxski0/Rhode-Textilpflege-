@@ -69,6 +69,7 @@ input, select, textarea { font: inherit; }
 /* ── Buttons ───────────────────────────────────────────────── */
 .btn-cta {
   display: inline-flex;
+  will-change: transform;
   align-items: center;
   gap: 10px;
   background: var(--orange);
@@ -172,21 +173,70 @@ input, select, textarea { font: inherit; }
 .reveal-up,
 .reveal-left,
 .reveal-right,
-.reveal-scale {
+.reveal-scale,
+.reveal-blur,
+.reveal-clip {
   opacity: 0;
-  transition: opacity 0.7s ease, transform 0.7s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  will-change: opacity, transform;
+  transition: opacity 0.85s cubic-bezier(0.22, 1, 0.36, 1),
+              transform 0.85s cubic-bezier(0.22, 1, 0.36, 1);
 }
-.reveal-up    { transform: translateY(40px); }
-.reveal-left  { transform: translateX(-40px); }
-.reveal-right { transform: translateX(40px); }
-.reveal-scale { transform: scale(0.92); }
+.reveal-up    { transform: translateY(70px); }
+.reveal-left  { transform: translateX(-70px) rotate(-1.5deg); }
+.reveal-right { transform: translateX(70px) rotate(1.5deg); }
+.reveal-scale { transform: scale(0.88); }
+
+/* Blur variant — e.g. for process section images */
+.reveal-blur {
+  transform: translateY(40px);
+  filter: blur(8px);
+  transition: opacity 0.9s cubic-bezier(0.22, 1, 0.36, 1),
+              transform 0.9s cubic-bezier(0.22, 1, 0.36, 1),
+              filter 0.7s ease;
+}
+.reveal-blur.is-visible { filter: blur(0); }
+
+/* Clip-wipe variant — images wipe in from left */
+.reveal-clip {
+  opacity: 1;
+  clip-path: inset(0 100% 0 0);
+  transition: clip-path 0.9s cubic-bezier(0.77, 0, 0.18, 1);
+}
+.reveal-clip.is-visible { clip-path: inset(0 0% 0 0); }
 
 .reveal-up.is-visible,
 .reveal-left.is-visible,
 .reveal-right.is-visible,
-.reveal-scale.is-visible {
+.reveal-scale.is-visible,
+.reveal-blur.is-visible {
   opacity: 1;
   transform: none;
+}
+
+/* Word-by-word split animation */
+.word-wrap { overflow: hidden; display: inline-block; }
+.split-word {
+  display: inline-block;
+  opacity: 0;
+  transform: translateY(100%);
+  transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1),
+              transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+  transition-delay: var(--wd, 0ms);
+}
+.split-word.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+/* Number ticker highlight */
+.stat-num {
+  display: inline-block;
+  transition: transform 0.3s ease;
+}
+.stat-num.popping {
+  transform: scale(1.15);
+  color: var(--green);
+  transition: transform 0.15s ease;
 }
 
 /* ── Navigation ────────────────────────────────────────────── */
@@ -333,17 +383,17 @@ input, select, textarea { font: inherit; }
   position: relative;
   display: flex;
   flex-direction: column;
-  justify-content: center;
   overflow: hidden;
-  padding: 120px clamp(20px, 4vw, 60px) 100px;
+  padding: 0 clamp(20px, 4vw, 60px) 0;
   max-width: 100%;
 }
 
-/* Hero: Real photo/video layer */
+/* Hero: Real photo/video layer — parallax target */
 .hero-media {
   position: absolute;
-  inset: 0;
+  inset: -20% 0 -20%;  /* extra space for parallax travel */
   z-index: 0;
+  will-change: transform;
 }
 .hero-video {
   width: 100%;
@@ -351,7 +401,8 @@ input, select, textarea { font: inherit; }
   object-fit: cover;
   display: block;
 }
-.hero-video:not([src]) { display: none; }
+/* If video has no <source>, hide it so poster doesn't show as empty box */
+.hero-video:not(:has(source)):not([src]) { display: none; }
 
 /* Gradient overlay on top of the media */
 .hero-overlay {
@@ -529,6 +580,9 @@ input, select, textarea { font: inherit; }
 .hero-content {
   position: relative;
   z-index: 10;
+  margin-top: auto;
+  padding-top: clamp(140px, 22vh, 260px);
+  padding-bottom: 60px;
   max-width: var(--container);
   width: 100%;
   margin: 0 auto;
@@ -592,20 +646,18 @@ input, select, textarea { font: inherit; }
   flex-wrap: wrap;
 }
 
-/* Hero Stats */
+/* Hero Stats — sits in normal flow directly below hero-content */
 .hero-stats {
-  position: absolute;
-  bottom: 48px;
-  left: clamp(20px, 4vw, 60px);
-  right: clamp(20px, 4vw, 60px);
+  position: relative;
+  z-index: 10;
   max-width: var(--container);
-  margin: 0 auto;
+  width: 100%;
   display: flex;
   align-items: center;
   gap: 0;
-  z-index: 10;
-  border-top: 1px solid rgba(255,255,255,0.1);
-  padding-top: 32px;
+  border-top: 1px solid rgba(255,255,255,0.12);
+  padding: 28px 0 44px;
+  margin-bottom: auto;
 }
 .stat {
   display: flex;
@@ -2028,9 +2080,7 @@ input, select, textarea { font: inherit; }
 @media (max-width: 640px) {
   .hero-stats {
     flex-wrap: wrap;
-    position: static;
-    margin-top: 60px;
-    padding-top: 24px;
+    padding: 20px 0 36px;
   }
   .stat-divider { display: none; }
   .stat { flex: 1; min-width: 100px; padding: 0; }
