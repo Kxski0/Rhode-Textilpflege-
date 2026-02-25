@@ -388,12 +388,17 @@ input, select, textarea { font: inherit; }
   max-width: 100%;
 }
 
-/* Hero: Real photo/video layer — parallax target */
+/* Hero: Real photo/video layer — parallax target.
+   CSS-Hintergrund = immer sichtbarer Fallback (Unsplash).
+   Wird automatisch vom poster-Bild / Video überdeckt sobald vorhanden. */
 .hero-media {
   position: absolute;
   inset: -20% 0 -20%;  /* extra space for parallax travel */
   z-index: 0;
   will-change: transform;
+  background:
+    url('https://images.unsplash.com/photo-1558769132-cb1aea458c5e?w=1920&q=80&auto=format&fit=crop')
+    center / cover no-repeat;
 }
 .hero-video {
   width: 100%;
@@ -401,8 +406,8 @@ input, select, textarea { font: inherit; }
   object-fit: cover;
   display: block;
 }
-/* If video has no <source>, hide it so poster doesn't show as empty box */
-.hero-video:not(:has(source)):not([src]) { display: none; }
+/* Hide video element when no source is provided (poster-only mode) */
+.hero-video:not(:has(source)) { display: none; }
 
 /* Gradient overlay on top of the media */
 .hero-overlay {

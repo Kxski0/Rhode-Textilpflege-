@@ -57,19 +57,16 @@
        HERO
   ============================================================ -->
   <section class="hero" id="hero">
-    <!-- ═══════════════════════════════════════════════════════════════
-         VIDEO HINTERGRUND – so einbinden:
-         1. Lege deine Datei in den Ordner "videos/" (z. B. videos/hero.mp4)
-         2. Das poster-Bild (Standby-Bild wenn Video lädt) in "images/hero-bg.jpg"
-         3. Fertig – der Browser nimmt das Video, wenn es vorhanden ist
-         ═══════════════════════════════════════════════════════════════ -->
+    <!--
+    ╔══════════════════════════════════════════════════════════════════╗
+    ║  HINTERGRUNDBILD  → Speichere als:  images/hero-bg.jpg           ║
+    ║  HINTERGRUNDVIDEO → Speichere als:  videos/hero.mp4              ║
+    ║                     Dann die <source>-Zeile einkommentieren      ║
+    ╚══════════════════════════════════════════════════════════════════╝
+    -->
     <div class="hero-media">
-      <video class="hero-video" autoplay muted loop playsinline
-             poster="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?w=1920&q=85&auto=format&fit=crop">
-        <!--
-          Ersetze diesen Kommentar mit deiner echten Video-Zeile, sobald das Video bereit ist:
-          <source src="videos/hero.mp4" type="video/mp4" />
-        -->
+      <video class="hero-video" autoplay muted loop playsinline poster="images/hero-bg.jpg">
+        <!-- <source src="videos/hero.mp4" type="video/mp4"> -->
       </video>
     </div>
     <div class="hero-overlay"></div>
@@ -185,9 +182,10 @@
         <div class="about-visual">
           <div class="about-image-frame reveal-clip">
             <div class="image-placeholder about-img">
-              <!-- Ersetze die URL mit deinem echten Foto: src="images/about.jpg" -->
+              <!-- ★ BILD: Speichere als  images/about.jpg  → wird hier angezeigt -->
               <img
-                src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?w=800&q=85&auto=format&fit=crop&fp-y=0.4"
+                src="images/about.jpg"
+                onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1558769132-cb1aea458c5e?w=800&q=85&auto=format&fit=crop'"
                 alt="Mitarbeiterin an moderner Waschmaschine – Rohde Textilpflege Wuppertal"
                 class="about-real-img"
                 loading="lazy"
@@ -360,9 +358,10 @@
 
       <div class="process-image-strip reveal-blur">
         <div class="process-strip-img">
-          <!-- Ersetze die URL mit deinem echten Foto: src="images/process.jpg" -->
+          <!-- ★ BILD: Speichere als  images/process.jpg  → wird hier angezeigt -->
           <img
-            src="https://images.unsplash.com/photo-1582735689369-4fe89db7114c?w=900&q=85&auto=format&fit=crop"
+            src="images/process.jpg"
+            onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1582735689369-4fe89db7114c?w=900&q=85&auto=format&fit=crop'"
             alt="Mitarbeiterinnen mit frischer Wäsche – Rohde Textilpflege"
             loading="lazy"
           />
@@ -406,8 +405,12 @@
               <p>Professionelle Bearbeitung kundeneigener Flach- und Formwäsche – präzise und terminsicher.</p>
             </div>
             <div class="service-card service-card--event reveal-up" data-delay="50">
-              <!-- Ersetze die URL mit deinem echten Foto: src="images/event-hall.jpg" -->
-              <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1200&q=85&auto=format&fit=crop" alt="Elegante Tischdecken für Hotels und Events" class="card-img" loading="lazy" />
+              <!-- ★ BILD: Speichere als  images/event-hall.jpg  → wird hier angezeigt -->
+              <img
+                src="images/event-hall.jpg"
+                onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1200&q=85&auto=format&fit=crop'"
+                alt="Elegante Tischdecken für Hotels und Events" class="card-img" loading="lazy"
+              />
               <div class="card-img-overlay"></div>
               <div class="card-img-content">
                 <div class="card-icon">
@@ -418,8 +421,12 @@
               </div>
             </div>
             <div class="service-card service-card--img reveal-up" data-delay="100">
-              <!-- Ersetze die URL mit deinem echten Foto: src="images/healthcare.jpg" -->
-              <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800&q=85&auto=format&fit=crop" alt="Reinigung für das Gesundheitswesen – Pflege und Hygiene" class="card-img" loading="lazy" />
+              <!-- ★ BILD: Speichere als  images/healthcare.jpg  → wird hier angezeigt -->
+              <img
+                src="images/healthcare.jpg"
+                onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800&q=85&auto=format&fit=crop'"
+                alt="Reinigung für das Gesundheitswesen – Pflege und Hygiene" class="card-img" loading="lazy"
+              />
               <div class="card-img-overlay"></div>
               <div class="card-img-content">
                 <div class="card-icon" style="color:var(--white);">
@@ -455,9 +462,10 @@
           <!-- Industries strip below the 6 cards -->
           <div class="industries-strip reveal-up" data-delay="50">
             <span class="industries-strip-label">Unsere Branchen</span>
-            <!-- Ersetze die URL mit deinem echten Foto (6er-Collage): src="images/industries.jpg" -->
+            <!-- ★ BILD: Speichere als  images/industries.jpg  → wird hier angezeigt (6er-Collage) -->
             <img
-              src="https://images.unsplash.com/photo-1521791136064-7986c2920216?w=1600&q=85&auto=format&fit=crop&crop=top"
+              src="images/industries.jpg"
+              onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1521791136064-7986c2920216?w=1600&q=85&auto=format&fit=crop&crop=top'"
               alt="Unsere Kunden – Hotel, Gastronomie, Gesundheitswesen, Messe & Events"
               loading="lazy"
             />
@@ -564,10 +572,11 @@
     <div class="sustainability-bg" aria-hidden="true">
       <div class="sus-circle sus-circle-1"></div>
       <div class="sus-circle sus-circle-2"></div>
-      <!-- Kirschblüten-Baum: Ersetze mit deinem lizenzierten Bild: src="images/sustainability.jpg"
-           HINWEIS: Das Original-Bild (ilheartprint.de) ist lizenzpflichtig für kommerzielle Nutzung! -->
+      <!-- ★ BILD: Speichere als  images/sustainability.jpg  → dekorativer Baum rechts
+           HINWEIS: Kirschblüten-Original (ilheartprint.de) ist für kommerzielle Nutzung lizenzpflichtig! -->
       <img
-        src="https://images.unsplash.com/photo-1588880331179-bc9b93a8cb5e?w=800&q=85&auto=format&fit=crop"
+        src="images/sustainability.jpg"
+        onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1588880331179-bc9b93a8cb5e?w=800&q=85&auto=format&fit=crop'"
         alt=""
         class="sus-deco-img"
         aria-hidden="true"
@@ -780,9 +789,10 @@
         </div>
         <div class="career-visual reveal-clip">
           <div class="career-visual-wrap">
-            <!-- Ersetze die URL mit deinem echten Foto: src="images/career.jpg" -->
+            <!-- ★ BILD: Speichere als  images/career.jpg  → wird hier angezeigt -->
             <img
-              src="https://images.unsplash.com/photo-1521737711867-e3b97375c702?w=900&q=85&auto=format&fit=crop"
+              src="images/career.jpg"
+              onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1521737711867-e3b97375c702?w=900&q=85&auto=format&fit=crop'"
               alt="Mitarbeiterinnen der Rohde Textilpflege mit frisch gewaschener Wäsche"
               class="career-real-img"
               loading="lazy"
