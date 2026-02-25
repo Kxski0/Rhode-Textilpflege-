@@ -47,7 +47,7 @@ mobileNav?.querySelectorAll('a').forEach(link => {
 
 /* ── Intersection Observer: Reveal Animations ──────────────── */
 const revealElements = document.querySelectorAll(
-  '.reveal-up, .reveal-left, .reveal-right, .reveal-scale'
+  '.reveal-up, .reveal-left, .reveal-right, .reveal-scale, .reveal-blur, .reveal-clip'
 );
 
 const revealObserver = new IntersectionObserver((entries) => {
@@ -61,11 +61,18 @@ const revealObserver = new IntersectionObserver((entries) => {
     revealObserver.unobserve(el);
   });
 }, {
-  threshold: 0.12,
-  rootMargin: '0px 0px -40px 0px'
+  threshold: 0.1,
+  rootMargin: '0px 0px -60px 0px'
 });
 
 revealElements.forEach(el => revealObserver.observe(el));
+
+/* ── Auto-stagger grid children ─────────────────────────────── */
+document.querySelectorAll('.services-grid, .sus-pillars, .why-grid, .tips-grid').forEach(grid => {
+  Array.from(grid.children).forEach((child, i) => {
+    if (!child.dataset.delay) child.dataset.delay = String(i * 90);
+  });
+});
 
 /* ── Animated Counters ─────────────────────────────────────── */
 function animateCounter(el, target, duration = 1400) {
@@ -199,19 +206,81 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
   });
 });
 
-/* ── Parallax: Hero drum on scroll ──────────────────────────── */
+/* ── Parallax: Hero background + drum on scroll ─────────────── */
 const machineVisual = document.querySelector('.machine-visual');
-if (machineVisual) {
+const heroMedia     = document.querySelector('.hero-media');
+
+(function() {
+  let ticking = false;
   window.addEventListener('scroll', () => {
-    const scrollY = window.scrollY;
-    const heroHeight = document.querySelector('.hero')?.offsetHeight || 800;
-    if (scrollY < heroHeight) {
-      const factor = scrollY / heroHeight;
-      machineVisual.style.transform = `translateY(calc(-50% + ${factor * 60}px))`;
-      machineVisual.style.opacity = 1 - factor * 1.2;
-    }
+    if (ticking) return;
+    ticking = true;
+    requestAnimationFrame(() => {
+      const scrollY = window.scrollY;
+      const heroHeight = document.querySelector('.hero')?.offsetHeight || window.innerHeight;
+
+      if (scrollY < heroHeight) {
+        // Background image / video — slower scroll (parallax)
+        if (heroMedia) {
+          heroMedia.style.transform = `translateY(${scrollY * 0.3}px)`;
+        }
+        // Machine visual — slightly faster
+        if (machineVisual) {
+          const factor = scrollY / heroHeight;
+          machineVisual.style.transform = `translateY(calc(-50% + ${factor * 70}px))`;
+          machineVisual.style.opacity = Math.max(0, 1 - factor * 1.5);
+        }
+      }
+      ticking = false;
+    });
   }, { passive: true });
-}
+})();
+
+/* ── Magnetic CTA Buttons ────────────────────────────────────── */
+document.querySelectorAll('.btn-cta').forEach(btn => {
+  let leaveTimeout;
+
+  btn.addEventListener('mousemove', e => {
+    clearTimeout(leaveTimeout);
+    const rect = btn.getBoundingClientRect();
+    const x = (e.clientX - rect.left - rect.width  / 2) * 0.28;
+    const y = (e.clientY - rect.top  - rect.height / 2) * 0.28;
+    btn.style.transition = 'transform 0.1s ease';
+    btn.style.transform  = `translate(${x}px, ${y}px)`;
+  });
+
+  btn.addEventListener('mouseleave', () => {
+    btn.style.transition = 'transform 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94)';
+    btn.style.transform  = '';
+    leaveTimeout = setTimeout(() => { btn.style.transition = ''; }, 650);
+  });
+});
+
+/* ── Word-by-word headline split ─────────────────────────────── */
+(function() {
+  const headlines = document.querySelectorAll('.hero-headline');
+  headlines.forEach(headline => {
+    // Preserve <em> tags — split around them
+    const rawHtml = headline.innerHTML;
+    let wordIndex = 0;
+
+    const wrapped = rawHtml.replace(/([\w\u00C0-\u017E''\-]+)/g, (match) => {
+      const delay = wordIndex * 65;
+      wordIndex++;
+      return `<span class="word-wrap"><span class="split-word" style="--wd:${delay}ms">${match}</span></span>`;
+    });
+
+    headline.innerHTML = wrapped;
+
+    // Trigger when hero reveals
+    setTimeout(() => {
+      headline.querySelectorAll('.split-word').forEach(w => w.classList.add('is-visible'));
+    }, 400);
+  });
+})();
+
+/* ── Counter: pop animation at end ──────────────────────────── */
+/* (enhances existing counter in animateCounter) */
 
 /* ── Cursor: custom subtle dot ───────────────────────────────── */
 (function() {
