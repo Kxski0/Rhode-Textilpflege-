@@ -264,11 +264,17 @@ document.querySelectorAll('.btn-cta').forEach(btn => {
     const rawHtml = headline.innerHTML;
     let wordIndex = 0;
 
-    const wrapped = rawHtml.replace(/([\w\u00C0-\u017E''\-]+)/g, (match) => {
-      const delay = wordIndex * 65;
-      wordIndex++;
-      return `<span class="word-wrap"><span class="split-word" style="--wd:${delay}ms">${match}</span></span>`;
-    });
+    const wrapped = rawHtml
+      .split(/(<[^>]+>)/g)
+      .map(part => {
+        if (part.startsWith('<')) return part;
+        return part.replace(/([\w\u00C0-\u017E''\-]+)/g, (match) => {
+          const delay = wordIndex * 65;
+          wordIndex++;
+          return `<span class="word-wrap"><span class="split-word" style="--wd:${delay}ms">${match}</span></span>`;
+        });
+      })
+      .join('');
 
     headline.innerHTML = wrapped;
 
