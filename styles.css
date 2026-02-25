@@ -581,16 +581,18 @@ input, select, textarea { font: inherit; }
   50% { opacity: 0.2; }
 }
 
-/* Hero Content */
+/* Hero Content — flex:1 füllt den Raum und schiebt Stats ans Ende */
 .hero-content {
   position: relative;
   z-index: 10;
-  margin-top: auto;
-  padding-top: clamp(140px, 22vh, 260px);
-  padding-bottom: 60px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
   max-width: var(--container);
   width: 100%;
   margin: 0 auto;
+  padding: clamp(120px, 18vh, 210px) 0 48px;
 }
 .hero-label {
   display: inline-flex;
@@ -651,7 +653,7 @@ input, select, textarea { font: inherit; }
   flex-wrap: wrap;
 }
 
-/* Hero Stats — sits in normal flow directly below hero-content */
+/* Hero Stats — klebt am unteren Ende des Hero */
 .hero-stats {
   position: relative;
   z-index: 10;
@@ -661,8 +663,7 @@ input, select, textarea { font: inherit; }
   align-items: center;
   gap: 0;
   border-top: 1px solid rgba(255,255,255,0.12);
-  padding: 28px 0 44px;
-  margin-bottom: auto;
+  padding: 24px 0 44px;
 }
 .stat {
   display: flex;
