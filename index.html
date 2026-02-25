@@ -57,6 +57,13 @@
        HERO
   ============================================================ -->
   <section class="hero" id="hero">
+    <!-- Real video / image background -->
+    <div class="hero-media">
+      <video class="hero-video" autoplay muted loop playsinline poster="images/hero-bg.jpg">
+        <source src="videos/hero.mp4" type="video/mp4" />
+      </video>
+    </div>
+    <div class="hero-overlay"></div>
     <div class="hero-bg">
       <!-- Industrial Animated Machine Visual -->
       <div class="machine-visual" aria-hidden="true">
@@ -169,10 +176,12 @@
         <div class="about-visual">
           <div class="about-image-frame reveal-left">
             <div class="image-placeholder about-img">
-              <div class="placeholder-inner">
-                <span class="placeholder-icon">⚙</span>
-                <span>Modernste Anlagentechnik</span>
-              </div>
+              <img
+                src="images/about.jpg"
+                alt="Mitarbeiterin an moderner Waschmaschine – Rohde Textilpflege Wuppertal"
+                class="about-real-img"
+                loading="lazy"
+              />
             </div>
             <div class="about-badge reveal-scale" data-delay="200">
               <span class="badge-num">13+</span>
@@ -340,11 +349,12 @@
       </div>
 
       <div class="process-image-strip reveal-up">
-        <div class="process-img-placeholder">
-          <div class="placeholder-inner">
-            <span class="placeholder-icon">🏭</span>
-            <span>Blick in unsere Produktion</span>
-          </div>
+        <div class="process-strip-img">
+          <img
+            src="images/process.jpg"
+            alt="Mitarbeiterinnen mit frischer Wäsche – Rohde Textilpflege"
+            loading="lazy"
+          />
         </div>
         <div class="process-cta-block">
           <p>Bereit für saubere Ergebnisse?</p>
@@ -376,7 +386,7 @@
       <div class="services-content">
         <!-- Business -->
         <div class="tab-panel active" id="tab-business">
-          <div class="services-grid">
+          <div class="services-grid" id="business-grid">
             <div class="service-card reveal-up">
               <div class="card-icon">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg>
@@ -384,19 +394,27 @@
               <h3>Flach- & Formwäsche</h3>
               <p>Professionelle Bearbeitung kundeneigener Flach- und Formwäsche – präzise und terminsicher.</p>
             </div>
-            <div class="service-card reveal-up" data-delay="50">
-              <div class="card-icon">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+            <div class="service-card service-card--event reveal-up" data-delay="50">
+              <img src="images/event-hall.jpg" alt="Elegante Tischdecken für Hotels und Events" class="card-img" loading="lazy" />
+              <div class="card-img-overlay"></div>
+              <div class="card-img-content">
+                <div class="card-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+                </div>
+                <h3>Hotel & Gastronomie</h3>
+                <p>Vollversorgung für Hotels und gastronomische Betriebe – von der Tischwäsche bis zur Bettwäsche.</p>
               </div>
-              <h3>Hotel & Gastronomie</h3>
-              <p>Vollversorgung für Hotels und gastronomische Betriebe – von der Tischwäsche bis zur Bettwäsche.</p>
             </div>
-            <div class="service-card reveal-up" data-delay="100">
-              <div class="card-icon">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <div class="service-card service-card--img reveal-up" data-delay="100">
+              <img src="images/healthcare.jpg" alt="Reinigung für das Gesundheitswesen – Pflege und Hygiene" class="card-img" loading="lazy" />
+              <div class="card-img-overlay"></div>
+              <div class="card-img-content">
+                <div class="card-icon" style="color:var(--white);">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                </div>
+                <h3>Gardinenreinigung</h3>
+                <p>Professionelle Reinigung für Hotels, Gesundheitswesen und Verwaltungen.</p>
               </div>
-              <h3>Gardinenreinigung</h3>
-              <p>Professionelle Reinigung für Hotels, Gesundheitswesen und Verwaltungen.</p>
             </div>
             <div class="service-card reveal-up" data-delay="150">
               <div class="card-icon">
@@ -419,6 +437,16 @@
               <h3>Leasingwäsche & Wäschepool</h3>
               <p>Flexible Leasingmodelle und Notversorgung aus dem Wäschepool bei Engpässen.</p>
             </div>
+          </div>
+
+          <!-- Industries strip below the 6 cards -->
+          <div class="industries-strip reveal-up" data-delay="50">
+            <span class="industries-strip-label">Unsere Branchen</span>
+            <img
+              src="images/industries.jpg"
+              alt="Unsere Kunden – Hotel, Gastronomie, Gesundheitswesen, Messe & Events"
+              loading="lazy"
+            />
           </div>
         </div>
 
@@ -522,6 +550,14 @@
     <div class="sustainability-bg" aria-hidden="true">
       <div class="sus-circle sus-circle-1"></div>
       <div class="sus-circle sus-circle-2"></div>
+      <!-- Decorative cherry blossom tree (watermarked – please license from ilheartprint.de for commercial use) -->
+      <img
+        src="images/sustainability.jpg"
+        alt=""
+        class="sus-deco-img"
+        aria-hidden="true"
+        loading="lazy"
+      />
     </div>
     <div class="container">
       <div class="sus-headline reveal-up">
@@ -673,7 +709,7 @@
     <div class="container">
       <div class="career-grid">
         <div class="career-content reveal-left">
-          <div class="section-label section-label--light">Karriere</div>
+          <div class="section-label">Karriere</div>
           <h2 class="career-headline">
             Sauberer Job.<br />
             <em>Starke Zukunft.</em>
@@ -722,17 +758,19 @@
             <a href="mailto:kirschbaum@rohde-dienstleistungen.de" class="btn-cta">
               Initiativbewerbung senden <span class="btn-arrow">→</span>
             </a>
-            <a href="tel:+49202459469023" class="btn-ghost btn-ghost--light">
+            <a href="tel:+49202459469023" class="btn-ghost--light" style="display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(15,107,58,0.35);color:var(--green);padding:14px 28px;font-size:0.9rem;font-weight:500;border-radius:var(--radius);transition:all 0.2s ease;">
               <span>0202 / 459 469 -23</span>
             </a>
           </div>
         </div>
         <div class="career-visual reveal-right">
-          <div class="career-img-placeholder">
-            <div class="placeholder-inner">
-              <span class="placeholder-icon">👥</span>
-              <span>Unser Team in Wuppertal</span>
-            </div>
+          <div class="career-visual-wrap">
+            <img
+              src="images/career.jpg"
+              alt="Mitarbeiterinnen der Rohde Textilpflege mit frisch gewaschener Wäsche"
+              class="career-real-img"
+              loading="lazy"
+            />
           </div>
           <div class="career-quote">
             <p>"Einarbeitung auch für Quereinsteiger – bei uns zählt die Einstellung."</p>
