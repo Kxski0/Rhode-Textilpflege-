@@ -915,6 +915,31 @@ input, select, textarea { font: inherit; }
 .process .section-title { color: var(--dark); }
 .process .section-desc { color: #555; }
 
+/* Wäschekreislauf Bild */
+.cycle-visual {
+  margin-bottom: 72px;
+  text-align: center;
+}
+.cycle-visual--hidden {
+  display: none;
+}
+.cycle-img {
+  width: 100%;
+  max-width: 780px;
+  height: auto;
+  border-radius: 16px;
+  box-shadow: 0 16px 48px rgba(0,0,0,0.10);
+  display: block;
+  margin: 0 auto;
+}
+.cycle-caption {
+  margin-top: 16px;
+  font-size: 0.82rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #888;
+}
+
 .process-timeline {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
