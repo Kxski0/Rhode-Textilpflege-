@@ -396,7 +396,7 @@ input, select, textarea { font: inherit; }
   inset: -20% 0 -20%;  /* extra space for parallax travel */
   z-index: 0;
   will-change: transform;
-  background: #0d1a12;
+  background: #0d1a12 url('https://images.unsplash.com/photo-1558769132-cb1aea458c5e?w=1920&q=85&auto=format&fit=crop') center/cover no-repeat;
 }
 .hero-video {
   width: 100%;
@@ -422,7 +422,11 @@ input, select, textarea { font: inherit; }
 
 /* Hero Background Industrial Visual */
 .hero-bg {
-  display: none;
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  overflow: hidden;
 }
 
 /* Noise texture overlay */
@@ -1607,6 +1611,7 @@ input, select, textarea { font: inherit; }
   display: flex;
   flex-direction: column;
   gap: 12px;
+  overflow: hidden;
   transition: border-color var(--transition), box-shadow var(--transition), transform var(--transition);
 }
 .tip-card:hover {
@@ -1624,6 +1629,15 @@ input, select, textarea { font: inherit; }
 .tip-card--featured p { color: rgba(255,255,255,0.6); }
 .tip-card--featured .tip-meta { color: rgba(255,255,255,0.35); }
 .tip-card--featured .tip-link { color: var(--orange); }
+
+.tip-img {
+  display: block;
+  width: calc(100% + 56px);
+  margin: -32px -28px 20px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: var(--radius) var(--radius) 0 0;
+}
 
 .tip-category {
   font-size: 0.68rem;
@@ -2063,80 +2077,128 @@ input, select, textarea { font: inherit; }
 .footer-legal a:hover { color: rgba(255,255,255,0.6); }
 
 /* ── Responsive ─────────────────────────────────────────────── */
+
+/* ── 1100px – Tablet landscape ──────────────────────────────── */
 @media (max-width: 1100px) {
   .process-timeline { grid-template-columns: repeat(4, 1fr); }
+  .why-grid { grid-template-columns: repeat(3, 1fr); }
 }
 
+/* ── 960px – Tablet portrait ────────────────────────────────── */
 @media (max-width: 960px) {
+  /* Nav */
   .nav-links, .nav-cta { display: none; }
   .nav-hamburger { display: flex; }
 
-  .about-grid { grid-template-columns: 1fr; }
-  .about-visual { max-width: 500px; }
+  /* Hero */
+  .hero-cta { flex-direction: column; align-items: flex-start; gap: 14px; }
 
+  /* Über uns */
+  .about-grid { grid-template-columns: 1fr; }
+  .about-visual { max-width: 500px; margin: 0 auto; }
+
+  /* Prozess */
   .process-timeline { grid-template-columns: repeat(2, 1fr); }
   .process-image-strip { grid-template-columns: 1fr; }
   .process-cta-block { text-align: left; }
 
+  /* Leistungen */
+  .services-tabs { width: 100%; overflow-x: auto; scrollbar-width: none; }
+  .services-tabs::-webkit-scrollbar { display: none; }
   .services-grid { grid-template-columns: repeat(2, 1fr); }
   .services-grid--private { grid-template-columns: 1fr; }
-
   .rental-grid { grid-template-columns: 1fr; }
 
+  /* Nachhaltigkeit */
   .sus-pillars { grid-template-columns: 1fr; }
 
+  /* Warum wir */
   .why-grid { grid-template-columns: repeat(2, 1fr); }
 
+  /* Karriere */
   .career-grid { grid-template-columns: 1fr; }
+  .career-visual { max-width: 500px; margin: 0 auto; }
 
-  .tips-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
+  /* Tipps */
+  .tips-grid { grid-template-columns: repeat(2, 1fr); }
   .tip-card--featured { grid-column: span 2; }
 
+  /* FAQ */
   .faq-grid { grid-template-columns: 1fr; }
   .faq-intro { position: static; }
 
+  /* Kontakt */
   .contact-grid { grid-template-columns: 1fr; }
 
+  /* Footer */
   .footer-grid { grid-template-columns: 1fr 1fr; }
 }
 
+/* ── 640px – Mobile ─────────────────────────────────────────── */
 @media (max-width: 640px) {
-  .hero-stats {
-    flex-wrap: wrap;
-    padding: 20px 0 36px;
-  }
+  /* Hero */
+  .hero { min-height: 100svh; }
+  .hero-content { padding: clamp(100px, 20vh, 160px) 0 32px; }
+  .hero-stats { flex-wrap: wrap; padding: 20px 0 32px; gap: 16px 0; }
   .stat-divider { display: none; }
   .stat { flex: 1; min-width: 100px; padding: 0; }
-
   .hero-scroll { display: none; }
+  .machine-visual { display: none; }
 
-  .machine-visual {
-    width: 300px;
-    height: 300px;
-    right: -20%;
-    opacity: 0.5;
-  }
+  /* Buttons */
+  .btn-cta--large { font-size: 0.88rem; padding: 14px 22px; }
+  .btn-ghost { font-size: 0.88rem; padding: 13px 20px; }
 
-  .about-badge {
-    bottom: -16px;
-    right: -12px;
-    padding: 16px;
-  }
+  /* Über uns */
+  .about-visual { max-width: 100%; }
+  .about-badge { bottom: -16px; right: -12px; padding: 16px; }
 
+  /* Prozess */
   .process-timeline { grid-template-columns: 1fr; }
+  .cycle-visual { margin-left: 0; margin-right: 0; }
 
+  /* Leistungen */
   .services-grid { grid-template-columns: 1fr; }
+  .tab-btn { padding: 10px 14px; font-size: 0.8rem; }
 
+  /* Nachhaltigkeit */
+  .sus-circle-1 { width: 280px; height: 280px; right: -100px; top: -60px; }
+  .sus-circle-2 { display: none; }
+  .sus-deco-img { width: clamp(160px, 50vw, 240px); right: -20px; bottom: -20px; }
+
+  /* Warum wir */
   .why-grid { grid-template-columns: 1fr; }
 
+  /* Karriere */
+  .career-visual { max-width: 100%; }
+
+  /* Tipps */
   .tips-grid { grid-template-columns: 1fr; }
   .tip-card--featured { grid-column: span 1; }
+  .tip-img { height: 160px; }
 
+  /* Kontakt */
   .form-row { grid-template-columns: 1fr; }
 
+  /* Footer */
   .footer-grid { grid-template-columns: 1fr; }
-
   .footer-bottom { flex-direction: column; align-items: flex-start; gap: 12px; }
+}
+
+/* ── 400px – Kleine Smartphones ─────────────────────────────── */
+@media (max-width: 400px) {
+  .hero-label { font-size: 0.62rem; letter-spacing: 0.12em; }
+  .btn-cta--large { font-size: 0.82rem; padding: 13px 18px; }
+
+  .about-badge { padding: 12px 16px; }
+  .badge-num { font-size: 1.6rem; }
+
+  .tip-img { height: 140px; }
+  .tip-card { padding: 24px 20px; }
+  .tip-img { width: calc(100% + 40px); margin: -24px -20px 16px; }
+
+  .services-tabs { gap: 1px; }
+  .tab-btn { padding: 9px 10px; font-size: 0.75rem; }
+
+  .footer-grid { gap: 32px; }
 }
