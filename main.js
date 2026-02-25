@@ -256,27 +256,15 @@ document.querySelectorAll('.btn-cta').forEach(btn => {
   });
 });
 
-/* ── Word-by-word headline split ─────────────────────────────── */
+/* ── Hero video: hide if file missing ────────────────────────── */
 (function() {
-  const headlines = document.querySelectorAll('.hero-headline');
-  headlines.forEach(headline => {
-    // Preserve <em> tags — split around them
-    const rawHtml = headline.innerHTML;
-    let wordIndex = 0;
-
-    const wrapped = rawHtml.replace(/([\w\u00C0-\u017E''\-]+)/g, (match) => {
-      const delay = wordIndex * 65;
-      wordIndex++;
-      return `<span class="word-wrap"><span class="split-word" style="--wd:${delay}ms">${match}</span></span>`;
-    });
-
-    headline.innerHTML = wrapped;
-
-    // Trigger when hero reveals
-    setTimeout(() => {
-      headline.querySelectorAll('.split-word').forEach(w => w.classList.add('is-visible'));
-    }, 400);
-  });
+  const video = document.querySelector('.hero-video');
+  if (!video) return;
+  const source = video.querySelector('source');
+  if (source) {
+    source.addEventListener('error', () => { video.style.display = 'none'; });
+  }
+  video.addEventListener('error', () => { video.style.display = 'none'; });
 })();
 
 /* ── Counter: pop animation at end ──────────────────────────── */
