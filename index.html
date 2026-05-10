@@ -1,1224 +1,563 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Rohde Wäscherei & Textilpflege GmbH – Moderne Großwäscherei in Wuppertal. Über 13 Jahre Erfahrung, höchste Hygiene- und Qualitätsstandards, nachhaltige Waschverfahren." />
-  <title>Rohde Wäscherei & Textilpflege – Wuppertal</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Gartenservice Klingenhagen – Professionelle Erd- und Baggerarbeiten, Pflasterarbeiten, Baumfällungen und Grünpflege in Eschershausen und Niedersachsen. Jetzt kostenloses Angebot anfragen!">
+  <meta name="keywords" content="Gartenservice, Erdbau, Baggerarbeiten, Pflasterarbeiten, Baumfällung, Grünpflege, Eschershausen, Niedersachsen">
+  <meta property="og:title" content="Gartenservice Klingenhagen – Erdbau & Grünpflege">
+  <meta property="og:description" content="Professionelle Erd- und Baggerarbeiten in Niedersachsen. Zuverlässig, fair, sauber.">
+  <title>Gartenservice Klingenhagen – Erdbau, Baggerarbeiten & Grünpflege | Eschershausen</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;500;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-  <!-- ============================================================
+  <!-- ═══════════════════════════════════════════
        NAVIGATION
-  ============================================================ -->
-  <header class="nav-header" id="nav-header">
-    <div class="nav-inner">
-      <a href="#" class="nav-logo">
-        <span class="logo-mark">R</span>
-        <span class="logo-text">ROHDE <em>Textilpflege</em></span>
-      </a>
-      <nav class="nav-links" id="nav-links">
-        <a href="#ueber-uns">Über uns</a>
-        <a href="#prozess">Prozess</a>
-        <a href="#leistungen">Leistungen</a>
-        <a href="#nachhaltigkeit">Nachhaltigkeit</a>
-        <a href="#karriere">Karriere</a>
-        <a href="#kontakt">Kontakt</a>
-      </nav>
-      <a href="#kontakt" class="btn-cta nav-cta">Termin vereinbaren</a>
-      <button class="nav-hamburger" id="nav-hamburger" aria-label="Menü öffnen">
-        <span></span><span></span><span></span>
-      </button>
+  ════════════════════════════════════════════ -->
+  <nav class="nav" aria-label="Hauptnavigation">
+    <div class="container">
+      <div class="nav-inner">
+        <a href="index.html" class="nav-logo" aria-label="Zur Startseite">
+          <div class="nav-logo-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="22" height="22">
+              <path d="M3 17l3-8 3 3 3-5 3 3 3-5v12H3z"/>
+            </svg>
+          </div>
+          <div class="nav-logo-text">
+            <span class="nav-logo-name">Klingenhagen</span>
+            <span class="nav-logo-sub">Gartenservice</span>
+          </div>
+        </a>
+
+        <ul class="nav-menu" role="list">
+          <li><a href="leistungen.html" class="nav-link">Leistungen</a></li>
+          <li><a href="referenzen.html" class="nav-link">Referenzen</a></li>
+          <li><a href="ueber-uns.html" class="nav-link">Über uns</a></li>
+          <li><a href="kontakt.html" class="nav-link">Kontakt</a></li>
+        </ul>
+
+        <div class="nav-right">
+          <a href="tel:+491737580997" class="nav-phone" aria-label="Anrufen">
+            <svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.8a19.79 19.79 0 01-3.07-8.64A2 2 0 012.18 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 8.15a16 16 0 006.05 6.05l1.45-1.41a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+            +49 173 7580997
+          </a>
+          <a href="kontakt.html" class="btn btn-primary nav-cta">Kostenloses Angebot</a>
+        </div>
+
+        <button class="nav-toggle" aria-label="Menü öffnen" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
     </div>
-  </header>
+  </nav>
 
-  <!-- Scroll Progress -->
-  <div class="scroll-progress" id="scroll-progress"></div>
-
-  <!-- Mobile Nav Overlay -->
-  <div class="mobile-nav" id="mobile-nav">
-    <button class="mobile-nav-close" id="mobile-nav-close" aria-label="Menü schließen">✕</button>
-    <nav>
-      <a href="#ueber-uns">Über uns</a>
-      <a href="#prozess">Prozess</a>
-      <a href="#leistungen">Leistungen</a>
-      <a href="#nachhaltigkeit">Nachhaltigkeit</a>
-      <a href="#karriere">Karriere</a>
-      <a href="#kontakt">Kontakt</a>
-    </nav>
-    <a href="#kontakt" class="btn-cta">Termin vereinbaren</a>
+  <!-- Mobile Fullscreen Nav -->
+  <div class="nav-mobile" role="dialog" aria-modal="true" aria-label="Mobile Navigation">
+    <ul role="list">
+      <li><a href="leistungen.html" class="nav-link">Leistungen</a></li>
+      <li><a href="referenzen.html" class="nav-link">Referenzen</a></li>
+      <li><a href="ueber-uns.html" class="nav-link">Über uns</a></li>
+      <li><a href="kontakt.html" class="nav-link">Kontakt</a></li>
+    </ul>
+    <a href="kontakt.html" class="btn btn-primary" style="margin-top:2rem;font-size:1rem;padding:1rem 2.5rem;">Kostenloses Angebot</a>
+    <a href="tel:+491737580997" style="margin-top:1.25rem;font-family:var(--font-sub);font-size:1rem;color:rgba(255,255,255,0.55);display:flex;align-items:center;gap:.5rem;">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#E8A020" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" width="16" height="16"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.8a19.79 19.79 0 01-3.07-8.64A2 2 0 012.18 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 8.15a16 16 0 006.05 6.05l1.45-1.41a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+      +49 173 7580997
+    </a>
   </div>
 
-  <!-- ============================================================
+  <!-- ═══════════════════════════════════════════
        HERO
-  ============================================================ -->
-  <section class="hero" id="hero">
-    <!--
-    ╔══════════════════════════════════════════════════════════════════╗
-    ║  HINTERGRUNDBILD  → Speichere als:  images/hero-bg.jpg           ║
-    ║  HINTERGRUNDVIDEO → Speichere als:  videos/hero.mp4              ║
-    ║                     Dann die <source>-Zeile einkommentieren      ║
-    ╚══════════════════════════════════════════════════════════════════╝
-    -->
-    <div class="hero-media">
-      <video class="hero-video" autoplay muted loop playsinline>
-        <source src="videos/hero.mp4" type="video/mp4">
-      </video>
-    </div>
+  ════════════════════════════════════════════ -->
+  <section class="hero" id="hero" aria-label="Hero-Bereich">
+    <!-- REPLACE: hero.jpg – Ihr Hauptbild (z.B. Bagger bei der Arbeit, Natursteinpflaster, Landschaft) -->
+    <div class="hero-bg" role="img" aria-label="Gartenservice Klingenhagen – Bagger bei der Arbeit"></div>
     <div class="hero-overlay"></div>
-    <div class="hero-bg">
-      <!-- Industrial Animated Machine Visual -->
-      <div class="machine-visual" aria-hidden="true">
-        <div class="machine-drum">
-          <div class="drum-ring ring-1"></div>
-          <div class="drum-ring ring-2"></div>
-          <div class="drum-ring ring-3"></div>
-          <div class="drum-grid">
-            <div class="drum-spoke"></div>
-            <div class="drum-spoke"></div>
-            <div class="drum-spoke"></div>
-            <div class="drum-spoke"></div>
-            <div class="drum-spoke"></div>
-            <div class="drum-spoke"></div>
-          </div>
-          <div class="drum-center">
-            <div class="drum-inner-ring"></div>
-          </div>
-        </div>
-        <div class="machine-housing">
-          <div class="housing-panel">
-            <div class="panel-light active"></div>
-            <div class="panel-light"></div>
-            <div class="panel-light"></div>
-          </div>
-        </div>
-        <!-- Grid lines -->
-        <div class="grid-overlay" aria-hidden="true">
-          <div class="grid-h"></div>
-          <div class="grid-h"></div>
-          <div class="grid-h"></div>
-          <div class="grid-v"></div>
-          <div class="grid-v"></div>
-          <div class="grid-v"></div>
-        </div>
-      </div>
-    </div>
 
-    <div class="hero-content">
-      <div class="hero-label reveal-up">
-        <span class="label-dot"></span>
-        Wuppertal · Seit 2025
-      </div>
-      <h1 class="hero-headline reveal-up" data-delay="100">
-        Frische Wäsche,<br />
-        <em>erstklassiger</em> Service –<br />
-        Ihre Textilpflege<br />
-        in besten Händen
-      </h1>
-      <div class="hero-subline reveal-up" data-delay="200">
-        <div class="subline-item">
-          <span class="subline-icon">◆</span>
-          Moderne Großwäscherei mit über 13 Jahren Erfahrung
+    <div class="container">
+      <div class="hero-content">
+        <span class="hero-location">
+          <svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" width="12" height="12"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          Eschershausen &amp; Umgebung
+        </span>
+        <h1 class="hero-headline">Wir bewegen</h1>
+        <span class="hero-typed-line" aria-live="polite">
+          <span id="typed-hero"></span>
+        </span>
+        <p class="hero-sub">
+          Professionelle Erd- und Baggerarbeiten für private und gewerbliche Kunden in Niedersachsen. Zuverlässig, fair und sauber – von der ersten Schaufel bis zur letzten Pflasterreihe.
+        </p>
+        <div class="hero-actions">
+          <a href="kontakt.html" class="btn btn-primary btn-lg">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="18" height="18"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.8a19.79 19.79 0 01-3.07-8.64A2 2 0 012.18 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 8.15a16 16 0 006.05 6.05l1.45-1.41a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+            Angebot anfragen
+          </a>
+          <a href="referenzen.html" class="btn btn-outline-white btn-lg">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="18" height="18"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+            Referenzen ansehen
+          </a>
         </div>
-        <div class="subline-item">
-          <span class="subline-icon">◆</span>
-          2025 umfassend modernisiert
-        </div>
-        <div class="subline-item">
-          <span class="subline-icon">◆</span>
-          Höchste Hygiene- und Qualitätsstandards
-        </div>
-        <div class="subline-item">
-          <span class="subline-icon">◆</span>
-          Nachhaltige Waschverfahren
+        <div class="hero-scroll" aria-hidden="true">
+          <div class="hero-scroll-arrow"><span></span><span></span><span></span></div>
+          Scrollen
         </div>
       </div>
-      <div class="hero-cta reveal-up" data-delay="300">
-        <a href="#kontakt" class="btn-cta btn-cta--large">
-          Jetzt Abholtermin vereinbaren
-          <span class="btn-arrow">→</span>
-        </a>
-        <a href="#prozess" class="btn-ghost">
-          Prozess entdecken
-        </a>
-      </div>
-    </div>
-
-    <div class="hero-stats reveal-up" data-delay="400">
-      <div class="stat">
-        <span class="stat-num" data-count="13">0</span><span class="stat-unit">+</span>
-        <span class="stat-label">Jahre Erfahrung</span>
-      </div>
-      <div class="stat-divider"></div>
-      <div class="stat">
-        <span class="stat-num" data-count="2025">0</span>
-        <span class="stat-label">Modernisiert</span>
-      </div>
-      <div class="stat-divider"></div>
-      <div class="stat">
-        <span class="stat-num" data-count="100">0</span><span class="stat-unit">%</span>
-        <span class="stat-label">Hygienezertifiziert</span>
-      </div>
-    </div>
-
-    <div class="hero-scroll" aria-hidden="true">
-      <div class="scroll-indicator">
-        <div class="scroll-dot"></div>
-      </div>
-      <span>Scrollen</span>
     </div>
   </section>
 
-  <!-- ============================================================
-       ÜBER UNS
-  ============================================================ -->
-  <section class="about" id="ueber-uns">
+  <!-- ═══════════════════════════════════════════
+       KENNZAHLEN
+  ════════════════════════════════════════════ -->
+  <section class="stats" id="stats" aria-label="Kennzahlen">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item fade-up">
+          <div class="stat-number">
+            <span data-count="35" data-suffix="">0</span><span class="stat-suffix">+</span>
+          </div>
+          <div class="stat-label">Abgeschlossene Projekte</div>
+        </div>
+        <div class="stat-item fade-up delay-1">
+          <div class="stat-number">
+            <span data-count="35" data-suffix="">0</span><span class="stat-suffix">+</span>
+          </div>
+          <div class="stat-label">Zufriedene Kunden</div>
+        </div>
+        <div class="stat-item fade-up delay-2">
+          <div class="stat-number">
+            <span data-count="2" data-suffix="">0</span>
+          </div>
+          <div class="stat-label">Jahre Erfahrung</div>
+        </div>
+        <div class="stat-item fade-up delay-3">
+          <div class="stat-number">
+            <span data-count="100" data-suffix="">0</span><span class="stat-suffix">%</span>
+          </div>
+          <div class="stat-label">Zuverlässigkeit</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       ÜBER UNS PREVIEW
+  ════════════════════════════════════════════ -->
+  <section class="about-preview" id="about" aria-label="Über Robin Klingenhagen">
     <div class="container">
       <div class="about-grid">
-        <div class="about-visual">
-          <div class="about-image-frame reveal-clip">
-            <div class="image-placeholder about-img">
-              <!-- ★ BILD: Speichere als  images/about.jpg  → wird hier angezeigt -->
-              <img
-                src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?w=800&q=85&auto=format&fit=crop"
-                alt="Mitarbeiterin an moderner Waschmaschine – Rohde Textilpflege Wuppertal"
-                class="about-real-img"
-                loading="lazy"
-              />
-            </div>
-            <div class="about-badge reveal-scale" data-delay="200">
-              <span class="badge-num">13+</span>
-              <span class="badge-text">Jahre<br/>Expertise</span>
-            </div>
+        <div class="about-img-wrap slide-left">
+          <!-- REPLACE: robin.jpg – Persönliches Foto von Robin Klingenhagen -->
+          <div class="about-img" role="img" aria-label="Robin Klingenhagen, Inhaber Gartenservice Klingenhagen"></div>
+          <div class="about-badge" aria-label="Gegründet 2024">
+            <span class="about-badge-year">2024</span>
+            <span class="about-badge-text">Gegründet in<br>Eschershausen</span>
           </div>
-          <div class="about-accent-block reveal-scale" data-delay="150"></div>
         </div>
-
-        <div class="about-content reveal-right">
-          <div class="section-label">Über uns</div>
-          <h2 class="section-title">
-            Präzision &<br/>
-            <em>Verlässlichkeit</em><br/>
-            seit über einem Jahrzehnt.
-          </h2>
-          <p class="about-lead">
-            Die <strong>Rohde Wäscherei & Textilpflege GmbH</strong> steht für industrielle Qualität auf höchstem Niveau. Als Teil der <strong>Rohde Dienstleistungen GmbH</strong> vereinen wir jahrzehntelange Erfahrung mit modernster Technologie.
+        <div class="about-text slide-right">
+          <span class="section-label">Der Mann dahinter</span>
+          <h2 class="section-title">Robin<br>Klingenhagen</h2>
+          <p class="about-intro">
+            Seit meiner Kindheit faszinieren mich Maschinen und die Arbeit im Freien. Heute setze ich genau das für Sie um – mit einem Bagger in der Hand und dem Anspruch, jedes Projekt besser zu hinterlassen, als ich es vorgefunden habe.
           </p>
-          <p class="about-text">
-            Unser Standort in <strong>Wuppertal-Langerfeld, Lantert 1</strong>, wurde 2025 umfassend modernisiert – mit state-of-the-art Maschinen, biologisch abbaubaren Waschmitteln und einem digitalen Prozessmanagement, das lückenlose Dokumentation und Rückverfolgbarkeit garantiert.
-          </p>
-          <div class="about-values">
-            <div class="value-item">
-              <div class="value-icon">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-              </div>
-              <div>
-                <strong>Integrität</strong>
-                <span>Transparenz in jedem Arbeitsschritt</span>
-              </div>
-            </div>
-            <div class="value-item">
-              <div class="value-icon">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
-              </div>
-              <div>
-                <strong>Qualität</strong>
-                <span>Höchste Hygiene- & Pflegestandards</span>
-              </div>
-            </div>
-            <div class="value-item">
-              <div class="value-icon">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-              </div>
-              <div>
-                <strong>Service</strong>
-                <span>Rundum-Sorglos-Paket für Privat & Gewerbe</span>
-              </div>
-            </div>
-          </div>
-          <a href="#kontakt" class="btn-cta">Kontakt aufnehmen <span class="btn-arrow">→</span></a>
+          <ul class="about-checks" role="list">
+            <li class="about-check">
+              <span class="about-check-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5"><polyline points="20 6 9 17 4 12"/></svg>
+              </span>
+              Zuverlässig &amp; pünktlich – jedes Mal
+            </li>
+            <li class="about-check">
+              <span class="about-check-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5"><polyline points="20 6 9 17 4 12"/></svg>
+              </span>
+              Faire Preise ohne versteckte Kosten
+            </li>
+            <li class="about-check">
+              <span class="about-check-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5"><polyline points="20 6 9 17 4 12"/></svg>
+              </span>
+              Saubere Arbeit vom ersten bis zum letzten Tag
+            </li>
+          </ul>
+          <a href="ueber-uns.html" class="btn btn-outline-dark">
+            Mehr über Robin erfahren
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="16" height="16"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ============================================================
-       PROZESS
-  ============================================================ -->
-  <section class="process" id="prozess">
-    <div class="process-bg-text" aria-hidden="true">PROZESS</div>
-    <div class="container">
-      <div class="section-header reveal-up">
-        <div class="section-label section-label--light">Unser Prozess</div>
-        <h2 class="section-title">
-          So funktioniert<br />
-          <em>unser Service</em>
-        </h2>
-        <p class="section-desc">
-          Jeder Schritt unseres Prozesses ist präzise definiert – für maximale Qualität, lückenlose Hygiene und termingenaue Lieferung.
-        </p>
-      </div>
-
-      <!-- Wäschekreislauf Infografik — visueller Überblick -->
-      <div class="cycle-visual reveal-up" data-delay="100">
-        <!-- ★ BILD: Speichere als  images/kreislauf.jpg  → wird hier angezeigt -->
-        <img
-          src="https://images.unsplash.com/photo-1582735689369-4fe89db7114c?w=1200&q=85&auto=format&fit=crop"
-          alt="Der vollständige Wäschekreislauf – Von Abholung über Sortierung, Reinigung und Qualitätskontrolle bis zur Auslieferung"
-          class="cycle-img"
-          loading="lazy"
-        />
-        <p class="cycle-caption">Der vollständige Wäschekreislauf auf einen Blick</p>
-      </div>
-
-      <div class="process-timeline">
-        <div class="timeline-track" aria-hidden="true"></div>
-
-        <div class="process-step reveal-up" data-step="01">
-          <div class="step-number">01</div>
-          <div class="step-content">
-            <div class="step-icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/><path d="M5 8l3 3 4-4 4 4 3-3"/></svg>
-            </div>
-            <h3>Abholung der Schmutzwäsche</h3>
-            <p>Pünktliche Abholung direkt bei Ihnen – flexibel nach Ihrem Zeitplan.</p>
-          </div>
-        </div>
-
-        <div class="process-step reveal-up" data-step="02" data-delay="50">
-          <div class="step-number">02</div>
-          <div class="step-content">
-            <div class="step-icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 6h18M3 12h18M3 18h18"/><circle cx="19" cy="6" r="1" fill="currentColor"/><circle cx="19" cy="12" r="1" fill="currentColor"/><circle cx="19" cy="18" r="1" fill="currentColor"/></svg>
-            </div>
-            <h3>Wäscheannahme &amp; Gewichtserfassung</h3>
-            <p>Digitale Erfassung und Dokumentation jedes Waschpostens für vollständige Transparenz.</p>
-          </div>
-        </div>
-
-        <div class="process-step reveal-up" data-step="03" data-delay="100">
-          <div class="step-number">03</div>
-          <div class="step-content">
-            <div class="step-icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 6h16M4 12h8M4 18h12"/><rect x="14" y="10" width="8" height="8" rx="1"/></svg>
-            </div>
-            <h3>Sortierung nach Wäscheart</h3>
-            <p>Fachgerechte Trennung nach Material, Farbe und Pflegeanforderung.</p>
-          </div>
-        </div>
-
-        <div class="process-step reveal-up" data-step="04" data-delay="150">
-          <div class="step-number">04</div>
-          <div class="step-content">
-            <div class="step-icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
-            </div>
-            <h3>Dokumentation nach hohen Hygienestandards</h3>
-            <p>Lückenlose Protokollierung jedes Prozessschrittes – HACCP-konform und zertifiziert.</p>
-          </div>
-        </div>
-
-        <div class="process-step reveal-up" data-step="05" data-delay="200">
-          <div class="step-number">05</div>
-          <div class="step-content">
-            <div class="step-icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
-            </div>
-            <h3>Reiner Bereich – Sichtkontrolle</h3>
-            <p>Strenge Qualitätsprüfung im hygienisch gesicherten Reinbereich vor der Weiterverarbeitung.</p>
-          </div>
-        </div>
-
-        <div class="process-step reveal-up" data-step="06" data-delay="250">
-          <div class="step-number">06</div>
-          <div class="step-content">
-            <div class="step-icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z"/><path d="M12 6v6l4 2"/></svg>
-            </div>
-            <h3>Trocknung (Trockner oder Mangel)</h3>
-            <p>Materialgerechte Trocknung mit modernsten Anlagen – energieeffizient und schonend.</p>
-          </div>
-        </div>
-
-        <div class="process-step reveal-up" data-step="07" data-delay="300">
-          <div class="step-number">07</div>
-          <div class="step-content">
-            <div class="step-icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
-            </div>
-            <h3>Finishing (Bügeln, Legen)</h3>
-            <p>Professionelles Finishing für ein makelloses Ergebnis – perfekt präsentiert und verpackt.</p>
-          </div>
-        </div>
-
-        <div class="process-step reveal-up" data-step="08" data-delay="350">
-          <div class="step-number">08</div>
-          <div class="step-content">
-            <div class="step-icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
-            </div>
-            <h3>Finale Kontrolle &amp; Auslieferung</h3>
-            <p>Abschlusskontrolle und pünktliche Lieferung direkt zu Ihnen – terminsicher und zuverlässig.</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="process-image-strip reveal-blur">
-        <div class="process-strip-img">
-          <!-- ★ BILD: Speichere als  images/process.jpg  → wird hier angezeigt -->
-          <img
-            src="https://images.unsplash.com/photo-1582735689369-4fe89db7114c?w=900&q=85&auto=format&fit=crop"
-            alt="Mitarbeiterinnen mit frischer Wäsche – Rohde Textilpflege"
-            loading="lazy"
-          />
-        </div>
-        <div class="process-cta-block">
-          <p>Bereit für saubere Ergebnisse?</p>
-          <a href="#kontakt" class="btn-cta">Jetzt Termin vereinbaren <span class="btn-arrow">→</span></a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============================================================
+  <!-- ═══════════════════════════════════════════
        LEISTUNGEN
-  ============================================================ -->
-  <section class="services" id="leistungen">
+  ════════════════════════════════════════════ -->
+  <section class="services" id="leistungen" aria-label="Unsere Leistungen">
     <div class="container">
-      <div class="section-header reveal-up">
-        <div class="section-label">Leistungen</div>
-        <h2 class="section-title">
-          Für jede Anforderung<br />
-          <em>die richtige Lösung</em>
-        </h2>
+      <div class="section-header fade-up">
+        <span class="section-label">Was wir für Sie tun</span>
+        <h2 class="section-title">Unsere Leistungen</h2>
+        <p class="section-subtitle">Von der groben Erdarbeit bis zur feinen Pflasterreihe – wir übernehmen alles, was Ihr Grundstück braucht.</p>
       </div>
+      <div class="services-grid fade-up delay-1">
 
-      <div class="services-tabs reveal-up" data-delay="100">
-        <button class="tab-btn active" data-tab="business">Geschäftskunden</button>
-        <button class="tab-btn" data-tab="private">Privatkunden</button>
-        <button class="tab-btn" data-tab="rental">Mietwäsche</button>
-      </div>
-
-      <div class="services-content">
-        <!-- Business -->
-        <div class="tab-panel active" id="tab-business">
-          <div class="services-grid" id="business-grid">
-            <div class="service-card reveal-up">
-              <div class="card-icon">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg>
-              </div>
-              <h3>Flach- & Formwäsche</h3>
-              <p>Professionelle Bearbeitung kundeneigener Flach- und Formwäsche – präzise und terminsicher.</p>
+        <article class="service-card" role="article">
+          <!-- REPLACE: service1.jpg – Foto Erdbau / Baggerarbeiten / Geländegestaltung -->
+          <div class="service-overlay"></div>
+          <div class="service-content">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" width="22" height="22"><path d="M2 20h20M6 20V12l6-8 6 8v8M10 20v-5h4v5"/></svg>
             </div>
-            <div class="service-card service-card--event reveal-up" data-delay="50">
-              <!-- ★ BILD: Speichere als  images/event-hall.jpg  → wird hier angezeigt -->
-              <img
-                src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1200&q=85&auto=format&fit=crop"
-                alt="Elegante Tischdecken für Hotels und Events" class="card-img" loading="lazy"
-              />
-              <div class="card-img-overlay"></div>
-              <div class="card-img-content">
-                <div class="card-icon">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
-                </div>
-                <h3>Hotel & Gastronomie</h3>
-                <p>Vollversorgung für Hotels und gastronomische Betriebe – von der Tischwäsche bis zur Bettwäsche.</p>
-              </div>
-            </div>
-            <div class="service-card service-card--img reveal-up" data-delay="100">
-              <!-- ★ BILD: Speichere als  images/healthcare.jpg  → wird hier angezeigt -->
-              <img
-                src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800&q=85&auto=format&fit=crop"
-                alt="Reinigung für das Gesundheitswesen – Pflege und Hygiene" class="card-img" loading="lazy"
-              />
-              <div class="card-img-overlay"></div>
-              <div class="card-img-content">
-                <div class="card-icon" style="color:var(--white);">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-                </div>
-                <h3>Gardinenreinigung</h3>
-                <p>Professionelle Reinigung für Hotels, Gesundheitswesen und Verwaltungen.</p>
-              </div>
-            </div>
-            <div class="service-card reveal-up" data-delay="150">
-              <div class="card-icon">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1" y="3" width="15" height="13" rx="1"/><path d="M16 8h4l3 3v5h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
-              </div>
-              <h3>Messen & Events</h3>
-              <p>Schnelle Reinigung für Messen und Events – zuverlässig auch bei kurzfristigem Bedarf.</p>
-            </div>
-            <div class="service-card reveal-up" data-delay="200">
-              <div class="card-icon">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 17H3a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11a2 2 0 0 1 2 2v3m-5 14h-6a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-6z"/></svg>
-              </div>
-              <h3>Transportsysteme & Logistik</h3>
-              <p>Effiziente Abhol- und Liefersysteme mit präzisem Tracking und Termingarantie.</p>
-            </div>
-            <div class="service-card reveal-up" data-delay="250">
-              <div class="card-icon">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
-              </div>
-              <h3>Leasingwäsche & Wäschepool</h3>
-              <p>Flexible Leasingmodelle und Notversorgung aus dem Wäschepool bei Engpässen.</p>
-            </div>
-          </div>
-
-          <!-- Industries strip below the 6 cards -->
-          <div class="industries-strip reveal-up" data-delay="50">
-            <span class="industries-strip-label">Unsere Branchen</span>
-            <!-- ★ BILD: Speichere als  images/industries.jpg  → wird hier angezeigt (6er-Collage) -->
-            <img
-              src="https://images.unsplash.com/photo-1521791136064-7986c2920216?w=1600&q=85&auto=format&fit=crop&crop=top"
-              alt="Unsere Kunden – Hotel, Gastronomie, Gesundheitswesen, Messe & Events"
-              loading="lazy"
-            />
-          </div>
-        </div>
-
-        <!-- Private -->
-        <div class="tab-panel" id="tab-private">
-          <div class="services-grid services-grid--private">
-            <div class="service-card service-card--large reveal-up">
-              <div class="card-icon">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
-              </div>
-              <h3>Alltagskleidung</h3>
-              <p>Professionelle Pflege Ihrer Alltagskleidung – sanft, gründlich und materialgerecht. Jedes Stück wird mit höchster Sorgfalt behandelt.</p>
-              <div class="card-note">Maschinen- und trocknergeeignet</div>
-            </div>
-            <div class="service-card service-card--large reveal-up" data-delay="100">
-              <div class="card-icon">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
-              </div>
-              <h3>Heimtextilien</h3>
-              <p>Reinigung von Bettwäsche, Handtüchern, Vorhängen und Decken – frisch, hygienisch und langlebig gepflegt.</p>
-              <div class="card-note">Maschinen- und trocknergeeignet</div>
-            </div>
-            <div class="service-card service-card--large reveal-up" data-delay="200">
-              <div class="card-icon">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
-              </div>
-              <h3>Spezialreinigungen</h3>
-              <p>Für empfindliche Materialien, Delikatesse-Textilien und Sonderprogramme mit individueller Betreuung.</p>
-              <div class="card-note">Auf Anfrage – persönliche Beratung inklusive</div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Rental -->
-        <div class="tab-panel" id="tab-rental">
-          <div class="rental-grid">
-            <div class="rental-intro reveal-left">
-              <h3>Vorteile unseres<br /><em>Mietwäscheservice</em></h3>
-              <p>Keine Investitionskosten, keine Lagerhaltung, keine Waschsorgen. Mit unserem Mietwäscheservice konzentrieren Sie sich auf Ihr Kerngeschäft – den Rest erledigen wir.</p>
-              <a href="#kontakt" class="btn-cta">Beratungsgespräch vereinbaren <span class="btn-arrow">→</span></a>
-            </div>
-            <div class="rental-advantages reveal-right">
-              <div class="advantage-item" data-delay="0">
-                <div class="adv-icon">💰</div>
-                <div>
-                  <strong>Kostenersparnis</strong>
-                  <p>Keine Investition in Maschinen, kein Verschleiß, volle Kostenkontrolle.</p>
-                </div>
-              </div>
-              <div class="advantage-item" data-delay="50">
-                <div class="adv-icon">🛡</div>
-                <div>
-                  <strong>Hygiene & Qualität</strong>
-                  <p>Zertifizierte Reinigung nach höchsten Hygienestandards.</p>
-                </div>
-              </div>
-              <div class="advantage-item" data-delay="100">
-                <div class="adv-icon">⏱</div>
-                <div>
-                  <strong>Zeitersparnis</strong>
-                  <p>Kein Aufwand für Wäschepflege – mehr Zeit für Ihr Geschäft.</p>
-                </div>
-              </div>
-              <div class="advantage-item" data-delay="150">
-                <div class="adv-icon">🌿</div>
-                <div>
-                  <strong>Nachhaltigkeit</strong>
-                  <p>Ökologische Wäschepflege mit minimiertem Ressourcenverbrauch.</p>
-                </div>
-              </div>
-              <div class="advantage-item certs" data-delay="200">
-                <div class="adv-icon">🏆</div>
-                <div>
-                  <strong>Zertifizierte Standards</strong>
-                  <div class="cert-badges">
-                    <span class="cert-badge">GOTS</span>
-                    <span class="cert-badge">Fairtrade</span>
-                    <span class="cert-badge">Made in Green</span>
-                    <span class="cert-badge">Grüner Knopf</span>
-                  </div>
-                </div>
-              </div>
-              <div class="advantage-item" data-delay="250">
-                <div class="adv-icon">💬</div>
-                <div>
-                  <strong>Professionelle Beratung</strong>
-                  <p>Persönliche Betreuung und individuelle Lösungen für Ihren Bedarf.</p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============================================================
-       NACHHALTIGKEIT
-  ============================================================ -->
-  <section class="sustainability" id="nachhaltigkeit">
-    <div class="sustainability-bg" aria-hidden="true">
-      <div class="sus-circle sus-circle-1"></div>
-      <div class="sus-circle sus-circle-2"></div>
-      <!-- ★ BILD: Speichere als  images/sustainability.jpg  → dekorativer Baum rechts
-           HINWEIS: Kirschblüten-Original (ilheartprint.de) ist für kommerzielle Nutzung lizenzpflichtig! -->
-      <img
-        src="https://images.unsplash.com/photo-1588880331179-bc9b93a8cb5e?w=800&q=85&auto=format&fit=crop"
-        alt=""
-        class="sus-deco-img"
-        aria-hidden="true"
-        loading="lazy"
-      />
-    </div>
-    <div class="container">
-      <div class="sus-headline reveal-up">
-        <div class="section-label section-label--light">Nachhaltigkeit</div>
-        <h2 class="section-title sus-title">
-          Nachhaltigkeit ist für uns<br />
-          kein Trend.<br />
-          <em>Sondern Standard.</em>
-        </h2>
-      </div>
-
-      <div class="sus-pillars">
-        <div class="sus-pillar reveal-up" data-delay="0">
-          <div class="pillar-stat">
-            <span class="pillar-num" data-count="40">0</span>
-            <span class="pillar-unit">%</span>
-          </div>
-          <div class="pillar-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M8 11l3 3 5-5" stroke="#0F6B3A" stroke-width="2"/></svg>
-          </div>
-          <h3>Wassereinsparung</h3>
-          <p>Durch moderne Kreislaufsysteme und optimierte Waschprogramme verbrauchen wir deutlich weniger Wasser als konventionelle Wäschereien.</p>
-        </div>
-
-        <div class="sus-pillar reveal-up" data-delay="100">
-          <div class="pillar-stat">
-            <span class="pillar-num" data-count="35">0</span>
-            <span class="pillar-unit">%</span>
-          </div>
-          <div class="pillar-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
-          </div>
-          <h3>Energieeffizienz</h3>
-          <p>Wärmerückgewinnungssysteme und intelligente Steuerung reduzieren unseren Energieverbrauch erheblich und schonen das Klima.</p>
-        </div>
-
-        <div class="sus-pillar reveal-up" data-delay="200">
-          <div class="pillar-stat">
-            <span class="pillar-num" data-count="100">0</span>
-            <span class="pillar-unit">%</span>
-          </div>
-          <div class="pillar-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
-          </div>
-          <h3>Bio-Waschmittel</h3>
-          <p>Ausschließlich biologisch abbaubare Waschmittel ohne schädliche Rückstände – für Ihre Wäsche und unsere Umwelt.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============================================================
-       WARUM WIR
-  ============================================================ -->
-  <section class="why-us" id="warum">
-    <div class="container">
-      <div class="section-header reveal-up">
-        <div class="section-label">Ihre Entscheidung</div>
-        <h2 class="section-title">
-          Warum Sie sich für<br />
-          <em>uns entscheiden</em> sollten
-        </h2>
-      </div>
-
-      <div class="why-grid">
-        <div class="why-card reveal-up" data-delay="0">
-          <div class="why-num">01</div>
-          <div class="why-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-          </div>
-          <h3>Zuverlässigkeit & Pünktlichkeit</h3>
-          <p>Termintreue ist kein Versprechen, sondern gelebte Praxis. Jede Lieferung, pünktlich.</p>
-        </div>
-        <div class="why-card reveal-up" data-delay="50">
-          <div class="why-num">02</div>
-          <div class="why-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-          </div>
-          <h3>Kundennähe</h3>
-          <p>Persönliche Ansprechpartner, schnelle Reaktionszeiten und individuelle Betreuung.</p>
-        </div>
-        <div class="why-card reveal-up" data-delay="100">
-          <div class="why-num">03</div>
-          <div class="why-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg>
-          </div>
-          <h3>Flexibilität</h3>
-          <p>Saisonale Schwankungen, kurzfristige Anfragen, wechselnde Mengen – wir passen uns an.</p>
-        </div>
-        <div class="why-card reveal-up" data-delay="150">
-          <div class="why-num">04</div>
-          <div class="why-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
-          </div>
-          <h3>Qualität</h3>
-          <p>Jedes Stück wird mit industrieller Präzision und handwerklichem Anspruch gepflegt.</p>
-        </div>
-        <div class="why-card reveal-up" data-delay="200">
-          <div class="why-num">05</div>
-          <div class="why-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
-          </div>
-          <h3>Kostentransparenz</h3>
-          <p>Klare Preise, keine versteckten Kosten. Ehrliche Kalkulation von Anfang an.</p>
-        </div>
-        <div class="why-card reveal-up" data-delay="250">
-          <div class="why-num">06</div>
-          <div class="why-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-          </div>
-          <h3>Hygienestandards & Zertifizierungen</h3>
-          <p>GOTS, Fairtrade, Made in Green, Grüner Knopf – unsere Qualität ist dokumentiert und geprüft.</p>
-        </div>
-        <div class="why-card reveal-up" data-delay="300">
-          <div class="why-num">07</div>
-          <div class="why-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
-          </div>
-          <h3>Modernste Ausstattung</h3>
-          <p>2025 komplett modernisiert – state-of-the-art Maschinen für beste Ergebnisse.</p>
-        </div>
-        <div class="why-card reveal-up" data-delay="350">
-          <div class="why-num">08</div>
-          <div class="why-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
-          </div>
-          <h3>Nachhaltigkeit</h3>
-          <p>Ökologisch verantwortliches Handeln als fester Bestandteil unserer Unternehmensphilosophie.</p>
-        </div>
-        <div class="why-card reveal-up" data-delay="400">
-          <div class="why-num">09</div>
-          <div class="why-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-          </div>
-          <h3>Leasingwäsche</h3>
-          <p>Komplettlösung ohne Eigeninvestition – von der Beschaffung bis zur Pflege, alles aus einer Hand.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============================================================
-       KARRIERE
-  ============================================================ -->
-  <section class="career" id="karriere">
-    <div class="career-bg" aria-hidden="true">
-      <div class="career-texture"></div>
-    </div>
-    <div class="container">
-      <div class="career-grid">
-        <div class="career-content reveal-left">
-          <div class="section-label">Karriere</div>
-          <h2 class="career-headline">
-            Sauberer Job.<br />
-            <em>Starke Zukunft.</em>
-          </h2>
-          <p class="career-intro">
-            Wir suchen Menschen, die mit Sorgfalt, Verlässlichkeit und Teamgeist arbeiten. Branchenerfahrung? Nicht zwingend. Die richtige Einstellung? Immer.
-          </p>
-          <div class="career-benefits">
-            <div class="career-benefit">
-              <span class="benefit-check">✓</span>
-              <div>
-                <strong>Krisensicherer Arbeitsplatz</strong>
-                <span>Stabile Branche mit dauerhaftem Bedarf</span>
-              </div>
-            </div>
-            <div class="career-benefit">
-              <span class="benefit-check">✓</span>
-              <div>
-                <strong>Faire Bezahlung</strong>
-                <span>Transparente Vergütung, pünktlich und zuverlässig</span>
-              </div>
-            </div>
-            <div class="career-benefit">
-              <span class="benefit-check">✓</span>
-              <div>
-                <strong>Echte Teamkultur</strong>
-                <span>Kollegiales Miteinander und flache Hierarchien</span>
-              </div>
-            </div>
-            <div class="career-benefit">
-              <span class="benefit-check">✓</span>
-              <div>
-                <strong>Quereinsteiger willkommen</strong>
-                <span>Strukturierte Einarbeitung und vollständiges Training</span>
-              </div>
-            </div>
-            <div class="career-benefit">
-              <span class="benefit-check">✓</span>
-              <div>
-                <strong>Aufstiegsmöglichkeiten</strong>
-                <span>Entwicklungspfade und interne Förderung</span>
-              </div>
-            </div>
-          </div>
-          <div class="career-ctas">
-            <a href="mailto:kirschbaum@rohde-dienstleistungen.de" class="btn-cta">
-              Initiativbewerbung senden <span class="btn-arrow">→</span>
+            <h3 class="service-name">Erdbau</h3>
+            <p class="service-desc">Aushub, Planierarbeiten und professionelle Geländegestaltung für Ihr Bauvorhaben.</p>
+            <a href="leistungen.html#erdbau" class="service-arrow">
+              Mehr erfahren
+              <svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" width="14" height="14"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
             </a>
-            <a href="tel:+49202459469023" class="btn-ghost--light" style="display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(15,107,58,0.35);color:var(--green);padding:14px 28px;font-size:0.9rem;font-weight:500;border-radius:var(--radius);transition:all 0.2s ease;">
-              <span>0202 / 459 469 -23</span>
+          </div>
+        </article>
+
+        <article class="service-card" role="article">
+          <!-- REPLACE: service2.jpg – Foto Bagger / Baggerarbeiten auf Baustelle -->
+          <div class="service-overlay"></div>
+          <div class="service-content">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" width="22" height="22"><path d="M2 17l5-5 4 4 5-7 5 5M2 20h20"/></svg>
+            </div>
+            <h3 class="service-name">Baggerarbeiten</h3>
+            <p class="service-desc">Professionelle Baggerarbeiten jeder Art – präzise, effizient und termingerecht.</p>
+            <a href="leistungen.html#baggerarbeiten" class="service-arrow">
+              Mehr erfahren
+              <svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" width="14" height="14"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="service-card" role="article">
+          <!-- REPLACE: service3.jpg – Foto Pflasterarbeiten / gepflasterte Einfahrt -->
+          <div class="service-overlay"></div>
+          <div class="service-content">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" width="22" height="22"><rect x="2" y="14" width="5" height="5" rx=".5"/><rect x="9" y="14" width="5" height="5" rx=".5"/><rect x="16" y="14" width="5" height="5" rx=".5"/><rect x="2" y="7" width="5" height="5" rx=".5"/><rect x="9" y="7" width="5" height="5" rx=".5"/><rect x="16" y="7" width="5" height="5" rx=".5"/></svg>
+            </div>
+            <h3 class="service-name">Wegebau &amp; Pflaster</h3>
+            <p class="service-desc">Wege, Einfahrten und Terrassen in Naturstein oder Beton – dauerhaft und stilvoll.</p>
+            <a href="leistungen.html#pflaster" class="service-arrow">
+              Mehr erfahren
+              <svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" width="14" height="14"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="service-card" role="article">
+          <!-- REPLACE: service4.jpg – Foto Baumfällung / gefällter Baum / Motorsäge -->
+          <div class="service-overlay"></div>
+          <div class="service-content">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" width="22" height="22"><path d="M12 22V12M12 12C12 7 8 3 4 3c2 4 3 8 8 9zM12 12c0-5 4-9 8-9-2 4-3 8-8 9z"/></svg>
+            </div>
+            <h3 class="service-name">Baumfällungen</h3>
+            <p class="service-desc">Sichere Fällung und fachgerechte Entsorgung von Bäumen aller Größen.</p>
+            <a href="leistungen.html#baumfaellung" class="service-arrow">
+              Mehr erfahren
+              <svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" width="14" height="14"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="service-card" role="article">
+          <!-- REPLACE: service5.jpg – Foto Rasenpflege / Heckenschnitt / Grünfläche -->
+          <div class="service-overlay"></div>
+          <div class="service-content">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" width="22" height="22"><path d="M2 22s4-2 4-8c0 0 4 2 4 8M10 22s1-6 6-8c0 4-1 6-6 8M6 14V8M16 14V4"/></svg>
+            </div>
+            <h3 class="service-name">Grünpflege</h3>
+            <p class="service-desc">Rasenpflege, Heckenschnitt und ganzjährige Landschaftspflege aus einer Hand.</p>
+            <a href="leistungen.html#gruenpflege" class="service-arrow">
+              Mehr erfahren
+              <svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" width="14" height="14"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="service-card" role="article">
+          <!-- REPLACE: service6.jpg – Foto Treppenhaus / Reinigung / Gebäude -->
+          <div class="service-overlay"></div>
+          <div class="service-content">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" width="22" height="22"><path d="M3 22V12h4v10M9 22V8h4v14M15 22V4h4v18"/></svg>
+            </div>
+            <h3 class="service-name">Treppenhausreinigung</h3>
+            <p class="service-desc">Zuverlässige, regelmäßige Reinigung von Treppenhäusern und Außenbereichen.</p>
+            <a href="leistungen.html#reinigung" class="service-arrow">
+              Mehr erfahren
+              <svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" width="14" height="14"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       REFERENZEN PREVIEW
+  ════════════════════════════════════════════ -->
+  <section class="references" id="referenzen" aria-label="Unsere Referenzen">
+    <div class="container">
+      <div class="section-header fade-up">
+        <span class="section-label">Abgeschlossene Projekte</span>
+        <h2 class="section-title">Unsere Arbeiten<br>sprechen für sich</h2>
+      </div>
+      <div class="ref-grid">
+        <!-- REPLACE: ref1.jpg–ref6.jpg – Ihre echten Projektfotos (Vorher/Nachher, fertige Arbeiten) -->
+        <div class="ref-card fade-up">
+          <div class="ref-img" role="img" aria-label="Referenzprojekt Erdbau"></div>
+          <div class="ref-info">
+            <div class="ref-tag">Erdbau</div>
+            <div class="ref-title">Geländegestaltung Privatgrundstück</div>
+            <div class="ref-text">Komplette Neugestaltung inkl. Aushub und Planierung</div>
+          </div>
+        </div>
+        <div class="ref-card fade-up delay-1">
+          <div class="ref-img" role="img" aria-label="Referenzprojekt Pflasterarbeiten"></div>
+          <div class="ref-info">
+            <div class="ref-tag">Pflasterarbeiten</div>
+            <div class="ref-title">Einfahrt &amp; Terrasse in Naturstein</div>
+            <div class="ref-text">120 m² Natursteinpflaster, Entwässerung inklusive</div>
+          </div>
+        </div>
+        <div class="ref-card fade-up delay-2">
+          <div class="ref-img" role="img" aria-label="Referenzprojekt Grünpflege"></div>
+          <div class="ref-info">
+            <div class="ref-tag">Grünpflege</div>
+            <div class="ref-title">Ganzjährige Grundstückspflege</div>
+            <div class="ref-text">Rasenpflege, Heckenschnitt, Laubentsorgung</div>
+          </div>
+        </div>
+        <div class="ref-card fade-up delay-1">
+          <div class="ref-img" role="img" aria-label="Referenzprojekt Baggerarbeiten"></div>
+          <div class="ref-info">
+            <div class="ref-tag">Baggerarbeiten</div>
+            <div class="ref-title">Leitungsgraben für Neubau</div>
+            <div class="ref-text">Präziser Aushub, 45 m Länge, termingerecht</div>
+          </div>
+        </div>
+        <div class="ref-card fade-up delay-2">
+          <div class="ref-img" role="img" aria-label="Referenzprojekt Baumfällung"></div>
+          <div class="ref-info">
+            <div class="ref-tag">Baumfällung</div>
+            <div class="ref-title">Baumfällung &amp; Wurzelentfernung</div>
+            <div class="ref-text">3 alte Eichen inkl. Stubenfräsung und Entsorgung</div>
+          </div>
+        </div>
+        <div class="ref-card fade-up delay-3">
+          <div class="ref-img" role="img" aria-label="Referenzprojekt Wegebau"></div>
+          <div class="ref-info">
+            <div class="ref-tag">Wegebau</div>
+            <div class="ref-title">Gartenweg in Betonsteinen</div>
+            <div class="ref-text">Schotter-Unterbau, Randsteine, saubere Verfugung</div>
+          </div>
+        </div>
+      </div>
+      <div class="references-cta fade-up">
+        <a href="referenzen.html" class="btn btn-outline-dark btn-lg">Alle Referenzen ansehen</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       KUNDENSTIMMEN
+  ════════════════════════════════════════════ -->
+  <section class="testimonials" id="bewertungen" aria-label="Kundenstimmen">
+    <div class="container">
+      <div class="section-header fade-up">
+        <span class="section-label">Was Kunden sagen</span>
+        <h2 class="section-title light">Kundenstimmen</h2>
+        <p class="section-subtitle light">Vertrauen entsteht durch Arbeit, nicht durch Worte. Das sagen unsere Kunden.</p>
+      </div>
+
+      <div class="testimonials-slider fade-up delay-1" aria-label="Bewertungs-Slider">
+        <div class="testimonials-track">
+          <div class="testimonial-card">
+            <div class="testimonial-stars" aria-label="5 von 5 Sternen">
+              <svg viewBox="0 0 24 24" width="16" height="16"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" fill="#E8A020"/></svg>
+              <svg viewBox="0 0 24 24" width="16" height="16"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" fill="#E8A020"/></svg>
+              <svg viewBox="0 0 24 24" width="16" height="16"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" fill="#E8A020"/></svg>
+              <svg viewBox="0 0 24 24" width="16" height="16"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" fill="#E8A020"/></svg>
+              <svg viewBox="0 0 24 24" width="16" height="16"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" fill="#E8A020"/></svg>
+            </div>
+            <blockquote class="testimonial-quote">„Robin hat unsere komplette Einfahrt neu gepflastert. Termingerecht, sauber und zu einem fairen Preis. Man sieht, dass er für seine Arbeit brennt. Klare Empfehlung!"</blockquote>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar" aria-hidden="true">M</div>
+              <div>
+                <div class="testimonial-name">Marcus H.</div>
+                <div class="testimonial-place">Eschershausen</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-stars" aria-label="5 von 5 Sternen">
+              <svg viewBox="0 0 24 24" width="16" height="16"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" fill="#E8A020"/></svg>
+              <svg viewBox="0 0 24 24" width="16" height="16"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" fill="#E8A020"/></svg>
+              <svg viewBox="0 0 24 24" width="16" height="16"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" fill="#E8A020"/></svg>
+              <svg viewBox="0 0 24 24" width="16" height="16"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" fill="#E8A020"/></svg>
+              <svg viewBox="0 0 24 24" width="16" height="16"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" fill="#E8A020"/></svg>
+            </div>
+            <blockquote class="testimonial-quote">„Wir haben Robin mit dem Erdbau für unseren Neubau beauftragt. Absolut professionell, auf den Punkt gebracht und dabei noch angenehm im Umgang. So stelle ich mir Handwerk vor."</blockquote>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar" aria-hidden="true">S</div>
+              <div>
+                <div class="testimonial-name">Sandra K.</div>
+                <div class="testimonial-place">Holzminden</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-stars" aria-label="5 von 5 Sternen">
+              <svg viewBox="0 0 24 24" width="16" height="16"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" fill="#E8A020"/></svg>
+              <svg viewBox="0 0 24 24" width="16" height="16"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" fill="#E8A020"/></svg>
+              <svg viewBox="0 0 24 24" width="16" height="16"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" fill="#E8A020"/></svg>
+              <svg viewBox="0 0 24 24" width="16" height="16"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" fill="#E8A020"/></svg>
+              <svg viewBox="0 0 24 24" width="16" height="16"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" fill="#E8A020"/></svg>
+            </div>
+            <blockquote class="testimonial-quote">„Drei alte Eichen mussten weg, dazu noch Wurzelentfernung. Robin hat alles ohne Probleme erledigt – das Grundstück war nach dem Einsatz sogar aufgeräumter als vorher!"</blockquote>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar" aria-hidden="true">T</div>
+              <div>
+                <div class="testimonial-name">Thomas W.</div>
+                <div class="testimonial-place">Stadtoldendorf</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonials-controls fade-up delay-2">
+        <button class="testimonials-btn prev" aria-label="Vorherige Bewertung">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+        </button>
+        <div class="testimonials-dots" role="tablist" aria-label="Bewertungen Navigation">
+          <button class="testimonials-dot active" role="tab" aria-label="Bewertung 1" aria-selected="true"></button>
+          <button class="testimonials-dot" role="tab" aria-label="Bewertung 2" aria-selected="false"></button>
+          <button class="testimonials-dot" role="tab" aria-label="Bewertung 3" aria-selected="false"></button>
+        </div>
+        <button class="testimonials-btn next" aria-label="Nächste Bewertung">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       CTA BAND
+  ════════════════════════════════════════════ -->
+  <section class="cta-band" aria-label="Angebot anfragen">
+    <div class="container">
+      <div class="cta-grid">
+        <div class="fade-up">
+          <h2 class="cta-title">Bereit für<br>Ihr Projekt?</h2>
+          <p class="cta-sub">Egal ob kleiner Gartenumbau oder großes Bauprojekt – schildern Sie mir Ihr Vorhaben und ich melde mich innerhalb von 24 Stunden mit einem kostenlosen Angebot.</p>
+        </div>
+        <div class="cta-actions fade-up delay-2">
+          <a href="kontakt.html" class="btn btn-primary btn-lg">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="18" height="18"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.8a19.79 19.79 0 01-3.07-8.64A2 2 0 012.18 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 8.15a16 16 0 006.05 6.05l1.45-1.41a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+            Jetzt Angebot anfragen
+          </a>
+          <div>
+            <span class="cta-phone-label">Oder direkt anrufen</span>
+            <a href="tel:+491737580997" class="cta-phone">
+              <svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" width="18" height="18"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.8a19.79 19.79 0 01-3.07-8.64A2 2 0 012.18 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 8.15a16 16 0 006.05 6.05l1.45-1.41a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+              +49 173 7580997
             </a>
           </div>
         </div>
-        <div class="career-visual reveal-clip">
-          <div class="career-visual-wrap">
-            <!-- ★ BILD: Speichere als  images/career.jpg  → wird hier angezeigt -->
-            <img
-              src="https://images.unsplash.com/photo-1521737711867-e3b97375c702?w=900&q=85&auto=format&fit=crop"
-              alt="Mitarbeiterinnen der Rohde Textilpflege mit frisch gewaschener Wäsche"
-              class="career-real-img"
-              loading="lazy"
-            />
-          </div>
-          <div class="career-quote">
-            <p>"Einarbeitung auch für Quereinsteiger – bei uns zählt die Einstellung."</p>
-          </div>
-        </div>
       </div>
     </div>
   </section>
 
-  <!-- ============================================================
-       RATGEBER & TIPPS
-  ============================================================ -->
-  <section class="tips" id="ratgeber">
-    <div class="container">
-      <div class="section-header reveal-up">
-        <div class="section-label">Ratgeber</div>
-        <h2 class="section-title">
-          Expertenwissen<br />
-          <em>für Ihre Wäsche</em>
-        </h2>
-        <p class="section-desc">Professionelle Tipps aus der Praxis – redaktionell aufbereitet, direkt anwendbar.</p>
-      </div>
-
-      <div class="tips-grid">
-        <div class="tip-card tip-card--featured reveal-up">
-          <div class="tip-category">Fleckenbehandlung</div>
-          <h3>Der ultimative<br />Flecken-Guide</h3>
-          <p>Rotwein, Fett, Kugelschreiber, Blut, Gras, Schweiß, Deo, Lippenstift – wir zeigen, wie jede Art von Fleck professionell behandelt wird, bevor sie sich setzt.</p>
-          <div class="tip-meta">
-            <span>10 Min. Lesen</span>
-            <a href="#" class="tip-link">Weiterlesen →</a>
-          </div>
-        </div>
-        <div class="tip-card reveal-up" data-delay="50">
-          <img class="tip-img" src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?w=600&h=200&fit=crop&crop=entropy&q=75&auto=format" alt="Waschtemperatur" loading="lazy">
-          <div class="tip-category">Pflege</div>
-          <h3>Die richtige Waschtemperatur</h3>
-          <p>30°, 40°, 60° oder 90° – was wann und warum. Der Leitfaden für optimale Pflege.</p>
-          <div class="tip-meta">
-            <span>5 Min. Lesen</span>
-            <a href="#" class="tip-link">Weiterlesen →</a>
-          </div>
-        </div>
-        <div class="tip-card reveal-up" data-delay="100">
-          <img class="tip-img" src="https://images.unsplash.com/photo-1582735689369-4fe89db7114c?w=600&h=200&fit=crop&crop=entropy&q=75&auto=format" alt="Weichspüler" loading="lazy">
-          <div class="tip-category">Haushalt</div>
-          <h3>Weichspüler: Wann sinnvoll?</h3>
-          <p>Mythen, Fakten und die professionelle Sichtweise auf Weichspüler und Alternativen.</p>
-          <div class="tip-meta">
-            <span>4 Min. Lesen</span>
-            <a href="#" class="tip-link">Weiterlesen →</a>
-          </div>
-        </div>
-        <div class="tip-card reveal-up" data-delay="150">
-          <img class="tip-img" src="https://images.unsplash.com/photo-1588880331179-bc9b93a8cb5e?w=600&h=200&fit=crop&crop=entropy&q=75&auto=format" alt="Umweltfreundlich waschen" loading="lazy">
-          <div class="tip-category">Umwelt</div>
-          <h3>Umweltfreundlich waschen</h3>
-          <p>Wie Sie mit kleinen Änderungen im Waschverhalten einen großen ökologischen Unterschied machen.</p>
-          <div class="tip-meta">
-            <span>6 Min. Lesen</span>
-            <a href="#" class="tip-link">Weiterlesen →</a>
-          </div>
-        </div>
-        <div class="tip-card reveal-up" data-delay="200">
-          <img class="tip-img" src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=600&h=200&fit=crop&crop=entropy&q=75&auto=format" alt="Hygiene" loading="lazy">
-          <div class="tip-category">Hygiene</div>
-          <h3>Schimmel in der Wäsche vermeiden</h3>
-          <p>Ursachen, Prävention und professionelle Methoden gegen Schimmelbefall in Textilien.</p>
-          <div class="tip-meta">
-            <span>5 Min. Lesen</span>
-            <a href="#" class="tip-link">Weiterlesen →</a>
-          </div>
-        </div>
-        <div class="tip-card reveal-up" data-delay="250">
-          <img class="tip-img" src="https://images.unsplash.com/photo-1521791136064-7986c2920216?w=600&h=200&fit=crop&crop=entropy&q=75&auto=format" alt="Wäsche sortieren" loading="lazy">
-          <div class="tip-category">Organisation</div>
-          <h3>Wäsche richtig sortieren</h3>
-          <p>Systematische Sortierung schützt Ihre Textilien und sorgt für bessere Waschergebnisse.</p>
-          <div class="tip-meta">
-            <span>4 Min. Lesen</span>
-            <a href="#" class="tip-link">Weiterlesen →</a>
-          </div>
-        </div>
-        <div class="tip-card reveal-up" data-delay="300">
-          <img class="tip-img" src="https://images.unsplash.com/photo-1521737711867-e3b97375c702?w=600&h=200&fit=crop&crop=entropy&q=75&auto=format" alt="Trocknen" loading="lazy">
-          <div class="tip-category">Trocknen</div>
-          <h3>Richtig trocknen – Schonend & Effizient</h3>
-          <p>Trockner, Luft oder Mangel? Die optimale Trocknungsmethode für verschiedene Textilarten.</p>
-          <div class="tip-meta">
-            <span>5 Min. Lesen</span>
-            <a href="#" class="tip-link">Weiterlesen →</a>
-          </div>
-        </div>
-        <div class="tip-card reveal-up" data-delay="350">
-          <div class="tip-category">Industrie</div>
-          <h3>Nachhaltigkeit in Großwäschereien</h3>
-          <p>Einblick in industrielle Prozesse und deren Beitrag zu ökologischer Verantwortung.</p>
-          <div class="tip-meta">
-            <span>8 Min. Lesen</span>
-            <a href="#" class="tip-link">Weiterlesen →</a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============================================================
-       FAQ
-  ============================================================ -->
-  <section class="faq" id="faq">
-    <div class="container">
-      <div class="faq-grid">
-        <div class="faq-intro reveal-left">
-          <div class="section-label">FAQ</div>
-          <h2 class="section-title">
-            Häufige<br />
-            <em>Fragen</em>
-          </h2>
-          <p>Alle wichtigen Antworten – klar und direkt.</p>
-          <a href="#kontakt" class="btn-cta btn-cta--small">Weitere Fragen? Schreiben Sie uns <span class="btn-arrow">→</span></a>
-        </div>
-        <div class="faq-list reveal-right">
-          <div class="faq-item">
-            <button class="faq-question" aria-expanded="false">
-              Wie lange dauert die Reinigung?
-              <span class="faq-icon">+</span>
-            </button>
-            <div class="faq-answer">
-              <p>Die Bearbeitungszeit hängt von der Wäscheart und Menge ab. Standardaufträge werden in der Regel innerhalb von 24–48 Stunden bearbeitet. Für Express-Bestellungen sprechen Sie uns bitte direkt an.</p>
-            </div>
-          </div>
-          <div class="faq-item">
-            <button class="faq-question" aria-expanded="false">
-              Welche Zahlungsmethoden akzeptieren Sie?
-              <span class="faq-icon">+</span>
-            </button>
-            <div class="faq-answer">
-              <p>Wir akzeptieren Überweisung, SEPA-Lastschrift und auf Anfrage auch Barzahlung. Für Geschäftskunden bieten wir monatliche Rechnungsstellung an.</p>
-            </div>
-          </div>
-          <div class="faq-item">
-            <button class="faq-question" aria-expanded="false">
-              Bieten Sie einen Abhol- &amp; Lieferservice an?
-              <span class="faq-icon">+</span>
-            </button>
-            <div class="faq-answer">
-              <p>Ja, wir bieten einen vollständigen Abhol- und Lieferservice im Großraum Wuppertal an. Die genauen Konditionen und Liefergebiete besprechen wir gerne in einem persönlichen Gespräch.</p>
-            </div>
-          </div>
-          <div class="faq-item">
-            <button class="faq-question" aria-expanded="false">
-              Gibt es eine Mindestmenge?
-              <span class="faq-icon">+</span>
-            </button>
-            <div class="faq-answer">
-              <p>Für Privatkunden gibt es keine feste Mindestmenge. Für Geschäftskunden und Mietwäscheservice gelten individuelle Vereinbarungen, die wir gemeinsam festlegen.</p>
-            </div>
-          </div>
-          <div class="faq-item">
-            <button class="faq-question" aria-expanded="false">
-              Welche Materialien können gereinigt werden?
-              <span class="faq-icon">+</span>
-            </button>
-            <div class="faq-answer">
-              <p>Wir verarbeiten alle standard maschinenwaschbaren Textilien sowie viele Spezialgewebe. Für empfindliche oder besondere Materialien beraten wir Sie individuell. Nicht geeignet sind Stücke, die nur chemisch gereinigt werden dürfen.</p>
-            </div>
-          </div>
-          <div class="faq-item">
-            <button class="faq-question" aria-expanded="false">
-              Sind Ihre Waschverfahren umweltfreundlich?
-              <span class="faq-icon">+</span>
-            </button>
-            <div class="faq-answer">
-              <p>Ja. Wir verwenden ausschließlich biologisch abbaubare Waschmittel, moderne Wärmerückgewinnungssysteme und optimierte Waschprogramme zur Wasser- und Energieeinsparung.</p>
-            </div>
-          </div>
-          <div class="faq-item">
-            <button class="faq-question" aria-expanded="false">
-              Für welche Branchen arbeiten Sie?
-              <span class="faq-icon">+</span>
-            </button>
-            <div class="faq-answer">
-              <p>Wir betreuen Kunden aus Hotellerie, Gastronomie, Gesundheitswesen, Verwaltung, Messe & Event sowie Privathaushalte. Unsere Lösungen sind auf die jeweiligen Branchenanforderungen zugeschnitten.</p>
-            </div>
-          </div>
-          <div class="faq-item">
-            <button class="faq-question" aria-expanded="false">
-              Wie wird Hygiene sichergestellt?
-              <span class="faq-icon">+</span>
-            </button>
-            <div class="faq-answer">
-              <p>Wir arbeiten mit streng getrennten Schmutz- und Reinbereichen, lückenloser Dokumentation und zertifizierten Waschprogrammen. Unsere Prozesse entsprechen den höchsten hygienischen Anforderungen (HACCP-konform).</p>
-            </div>
-          </div>
-          <div class="faq-item">
-            <button class="faq-question" aria-expanded="false">
-              Was ist Mietwäsche und für wen lohnt sie sich?
-              <span class="faq-icon">+</span>
-            </button>
-            <div class="faq-answer">
-              <p>Beim Mietwäscheservice stellen wir Ihnen Textilien zur Verfügung, pflegen diese regelmäßig und tauschen sie aus. Das lohnt sich besonders für Hotels, Restaurants und Pflegeeinrichtungen, die ohne eigene Investition stets frische Wäsche benötigen.</p>
-            </div>
-          </div>
-          <div class="faq-item">
-            <button class="faq-question" aria-expanded="false">
-              Wie transparent sind Ihre Preise?
-              <span class="faq-icon">+</span>
-            </button>
-            <div class="faq-answer">
-              <p>Wir kalkulieren klar und nachvollziehbar. Nach Ihrer Anfrage erhalten Sie ein detailliertes Angebot ohne versteckte Kosten. Für Stammkunden bieten wir Rahmenverträge mit festen Konditionen an.</p>
-            </div>
-          </div>
-          <div class="faq-item">
-            <button class="faq-question" aria-expanded="false">
-              Wie ist die Haftung bei Beschädigungen?
-              <span class="faq-icon">+</span>
-            </button>
-            <div class="faq-answer">
-              <p>Wir gehen sorgfältig mit jedem Stück um. Im unwahrscheinlichen Fall einer Beschädigung informieren wir Sie umgehend und klären die Situation fair und transparent. Details entnehmen Sie unseren allgemeinen Geschäftsbedingungen.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============================================================
-       KONTAKT
-  ============================================================ -->
-  <section class="contact" id="kontakt">
-    <div class="container">
-      <div class="section-header reveal-up">
-        <div class="section-label">Kontakt</div>
-        <h2 class="section-title">
-          Sprechen Sie<br />
-          <em>mit uns</em>
-        </h2>
-      </div>
-
-      <div class="contact-grid">
-        <div class="contact-info reveal-left">
-          <div class="contact-card">
-            <div class="contact-person">
-              <div class="person-avatar">SK</div>
-              <div>
-                <strong>Sabine Kirschbaum</strong>
-                <span>Ihre Ansprechpartnerin</span>
-              </div>
-            </div>
-            <div class="contact-details">
-              <div class="contact-detail">
-                <div class="detail-icon">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-                </div>
-                <div>
-                  <strong>Adresse</strong>
-                  <address>Lantert 1<br />42107 Wuppertal</address>
-                </div>
-              </div>
-              <div class="contact-detail">
-                <div class="detail-icon">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.63 3.27 2 2 0 0 1 3.6 1h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.6a16 16 0 0 0 5.27 5.27l.95-.95a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-                </div>
-                <div>
-                  <strong>Telefon</strong>
-                  <a href="tel:+49202459469023" class="contact-link">0202 / 459 469 -23</a>
-                </div>
-              </div>
-              <div class="contact-detail">
-                <div class="detail-icon">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-                </div>
-                <div>
-                  <strong>E-Mail</strong>
-                  <a href="mailto:kirschbaum@rohde-dienstleistungen.de" class="contact-link">kirschbaum@rohde-dienstleistungen.de</a>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Map Placeholder -->
-          <div class="map-placeholder reveal-up" data-delay="100">
-            <div class="map-inner">
-              <div class="map-pin">
-                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C7.58 0 4 3.58 4 8c0 5.5 8 16 8 16s8-10.5 8-16c0-4.42-3.58-8-8-8zm0 11c-1.66 0-3-1.34-3-3s1.34-3 3-3 3 1.34 3 3-1.34 3-3 3z"/></svg>
-              </div>
-              <div class="map-label">
-                <strong>Rohde Textilpflege</strong>
-                <span>Lantert 1, 42107 Wuppertal</span>
-              </div>
-              <div class="map-grid" aria-hidden="true">
-                <div class="map-line map-line-h"></div>
-                <div class="map-line map-line-h"></div>
-                <div class="map-line map-line-h"></div>
-                <div class="map-line map-line-v"></div>
-                <div class="map-line map-line-v"></div>
-                <div class="map-line map-line-v"></div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="contact-form-wrap reveal-right">
-          <form class="contact-form" id="contact-form" novalidate>
-            <h3>Jetzt Anfrage senden</h3>
-            <div class="form-row">
-              <div class="form-group">
-                <label for="name">Name *</label>
-                <input type="text" id="name" name="name" placeholder="Ihr vollständiger Name" required />
-              </div>
-              <div class="form-group">
-                <label for="company">Unternehmen</label>
-                <input type="text" id="company" name="company" placeholder="Firma / Organisation" />
-              </div>
-            </div>
-            <div class="form-row">
-              <div class="form-group">
-                <label for="email">E-Mail *</label>
-                <input type="email" id="email" name="email" placeholder="ihre@email.de" required />
-              </div>
-              <div class="form-group">
-                <label for="phone">Telefon</label>
-                <input type="tel" id="phone" name="phone" placeholder="0202 / ..." />
-              </div>
-            </div>
-            <div class="form-group">
-              <label for="service">Leistung</label>
-              <select id="service" name="service">
-                <option value="">Bitte auswählen …</option>
-                <option>Geschäftskunden – Flach- & Formwäsche</option>
-                <option>Hotel & Gastronomie Vollversorgung</option>
-                <option>Gardinenreinigung</option>
-                <option>Messen & Events</option>
-                <option>Mietwäscheservice</option>
-                <option>Privatkunden – Alltagswäsche</option>
-                <option>Spezialreinigung</option>
-                <option>Sonstiges</option>
-              </select>
-            </div>
-            <div class="form-group">
-              <label for="message">Nachricht *</label>
-              <textarea id="message" name="message" rows="5" placeholder="Beschreiben Sie kurz Ihren Bedarf …" required></textarea>
-            </div>
-            <div class="form-row form-footer">
-              <button type="submit" class="btn-cta btn-cta--submit">
-                Anfrage senden <span class="btn-arrow">→</span>
-              </button>
-              <a href="#" class="feedback-link">Feedback geben</a>
-            </div>
-            <div class="form-success" id="form-success" aria-live="polite">
-              <span class="success-icon">✓</span>
-              Ihre Anfrage wurde erfolgreich gesendet. Wir melden uns in Kürze!
-            </div>
-          </form>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============================================================
+  <!-- ═══════════════════════════════════════════
        FOOTER
-  ============================================================ -->
-  <footer class="footer">
+  ════════════════════════════════════════════ -->
+  <footer class="footer" aria-label="Seitenfuß">
     <div class="container">
       <div class="footer-grid">
         <div class="footer-brand">
-          <a href="#" class="nav-logo footer-logo">
-            <span class="logo-mark">R</span>
-            <span class="logo-text">ROHDE <em>Textilpflege</em></span>
-          </a>
-          <p>Moderne Großwäscherei in Wuppertal. Präzision, Qualität und Nachhaltigkeit auf industriellem Niveau.</p>
-          <div class="footer-certs">
-            <span class="cert-badge cert-badge--sm">GOTS</span>
-            <span class="cert-badge cert-badge--sm">Fairtrade</span>
-            <span class="cert-badge cert-badge--sm">Made in Green</span>
-            <span class="cert-badge cert-badge--sm">Grüner Knopf</span>
+          <div class="footer-logo">
+            <div class="footer-logo-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="18" height="18"><path d="M3 17l3-8 3 3 3-5 3 3 3-5v12H3z"/></svg>
+            </div>
+            <span class="footer-logo-name">Gartenservice Klingenhagen</span>
+          </div>
+          <p class="footer-tagline">Professionelle Erd- und Gartenarbeiten in Eschershausen und dem Landkreis Holzminden seit 2024.</p>
+          <div class="footer-social" aria-label="Social Media">
+            <a href="#" class="footer-social-link" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+            </a>
+            <a href="#" class="footer-social-link" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
           </div>
         </div>
-        <div class="footer-nav">
-          <h4>Navigation</h4>
-          <a href="#ueber-uns">Über uns</a>
-          <a href="#prozess">Prozess</a>
-          <a href="#leistungen">Leistungen</a>
-          <a href="#nachhaltigkeit">Nachhaltigkeit</a>
-          <a href="#karriere">Karriere</a>
-          <a href="#ratgeber">Ratgeber</a>
-          <a href="#faq">FAQ</a>
-          <a href="#kontakt">Kontakt</a>
+
+        <div class="footer-col">
+          <div class="footer-col-title">Navigation</div>
+          <ul class="footer-links" role="list">
+            <li><a href="index.html" class="footer-link">Startseite</a></li>
+            <li><a href="leistungen.html" class="footer-link">Leistungen</a></li>
+            <li><a href="referenzen.html" class="footer-link">Referenzen</a></li>
+            <li><a href="ueber-uns.html" class="footer-link">Über uns</a></li>
+            <li><a href="kontakt.html" class="footer-link">Kontakt</a></li>
+          </ul>
         </div>
-        <div class="footer-nav">
-          <h4>Leistungen</h4>
-          <a href="#leistungen">Geschäftskunden</a>
-          <a href="#leistungen">Privatkunden</a>
-          <a href="#leistungen">Mietwäsche</a>
-          <a href="#leistungen">Hotel & Gastronomie</a>
-          <a href="#leistungen">Messen & Events</a>
-          <a href="#leistungen">Gardinenreinigung</a>
+
+        <div class="footer-col">
+          <div class="footer-col-title">Leistungen</div>
+          <ul class="footer-links" role="list">
+            <li><a href="leistungen.html#erdbau" class="footer-link">Erdbau</a></li>
+            <li><a href="leistungen.html#baggerarbeiten" class="footer-link">Baggerarbeiten</a></li>
+            <li><a href="leistungen.html#pflaster" class="footer-link">Pflasterarbeiten</a></li>
+            <li><a href="leistungen.html#baumfaellung" class="footer-link">Baumfällungen</a></li>
+            <li><a href="leistungen.html#gruenpflege" class="footer-link">Grünpflege</a></li>
+          </ul>
         </div>
-        <div class="footer-contact">
-          <h4>Kontakt</h4>
-          <p>Lantert 1<br />42107 Wuppertal</p>
-          <a href="tel:+49202459469023">0202 / 459 469 -23</a>
-          <a href="mailto:kirschbaum@rohde-dienstleistungen.de">kirschbaum@rohde-dienstleistungen.de</a>
-          <a href="#kontakt" class="btn-cta btn-cta--small footer-cta">Jetzt Anfrage senden</a>
+
+        <div class="footer-col">
+          <div class="footer-col-title">Kontakt</div>
+          <address style="font-style:normal;">
+            <div class="footer-contact-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" width="15" height="15"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span>Schillerstraße 8<br>37632 Eschershausen</span>
+            </div>
+            <div class="footer-contact-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" width="15" height="15"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.8a19.79 19.79 0 01-3.07-8.64A2 2 0 012.18 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 8.15a16 16 0 006.05 6.05l1.45-1.41a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+              <a href="tel:+491737580997">+49 173 7580997</a>
+            </div>
+            <div class="footer-contact-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" width="15" height="15"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              <a href="mailto:info@gs-klingenhagen.de">info@gs-klingenhagen.de</a>
+            </div>
+          </address>
         </div>
       </div>
+
       <div class="footer-bottom">
-        <p>© 2025 Rohde Wäscherei & Textilpflege GmbH · Teil der Rohde Dienstleistungen GmbH</p>
-        <div class="footer-legal">
+        <span class="footer-copy">&copy; 2024 Gartenservice Klingenhagen &ndash; Robin Klingenhagen &middot; Einzelunternehmen</span>
+        <nav class="footer-legal" aria-label="Rechtliches">
           <a href="#">Impressum</a>
           <a href="#">Datenschutz</a>
-          <a href="#">AGB</a>
-        </div>
+        </nav>
       </div>
     </div>
   </footer>
 
-  <script src="main.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/typed.js@2.1.0/dist/typed.umd.js"></script>
+  <script src="js/main.js"></script>
 </body>
 </html>

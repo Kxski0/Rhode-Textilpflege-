@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Referenzprojekte von Gartenservice Klingenhagen – Erdbau, Pflasterarbeiten, Grünpflege und Baumfällungen in Eschershausen und Niedersachsen.">
+  <title>Referenzen – Gartenservice Klingenhagen | Eschershausen</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;500;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav class="nav" aria-label="Hauptnavigation">
+    <div class="container">
+      <div class="nav-inner">
+        <a href="index.html" class="nav-logo" aria-label="Zur Startseite">
+          <div class="nav-logo-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="22" height="22"><path d="M3 17l3-8 3 3 3-5 3 3 3-5v12H3z"/></svg>
+          </div>
+          <div class="nav-logo-text">
+            <span class="nav-logo-name">Klingenhagen</span>
+            <span class="nav-logo-sub">Gartenservice</span>
+          </div>
+        </a>
+        <ul class="nav-menu" role="list">
+          <li><a href="leistungen.html" class="nav-link">Leistungen</a></li>
+          <li><a href="referenzen.html" class="nav-link active">Referenzen</a></li>
+          <li><a href="ueber-uns.html" class="nav-link">Über uns</a></li>
+          <li><a href="kontakt.html" class="nav-link">Kontakt</a></li>
+        </ul>
+        <div class="nav-right">
+          <a href="tel:+491737580997" class="nav-phone">
+            <svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.8a19.79 19.79 0 01-3.07-8.64A2 2 0 012.18 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 8.15a16 16 0 006.05 6.05l1.45-1.41a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+            +49 173 7580997
+          </a>
+          <a href="kontakt.html" class="btn btn-primary nav-cta">Kostenloses Angebot</a>
+        </div>
+        <button class="nav-toggle" aria-label="Menü öffnen">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="nav-mobile" role="dialog" aria-modal="true">
+    <ul role="list">
+      <li><a href="leistungen.html" class="nav-link">Leistungen</a></li>
+      <li><a href="referenzen.html" class="nav-link">Referenzen</a></li>
+      <li><a href="ueber-uns.html" class="nav-link">Über uns</a></li>
+      <li><a href="kontakt.html" class="nav-link">Kontakt</a></li>
+    </ul>
+    <a href="kontakt.html" class="btn btn-primary" style="margin-top:2rem;">Kostenloses Angebot</a>
+  </div>
+
+  <!-- PAGE HERO -->
+  <header class="page-hero" aria-label="Seitenheader Referenzen">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html">Startseite</a>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+        <span>Referenzen</span>
+      </nav>
+      <span class="section-label">Abgeschlossene Projekte</span>
+      <h1 class="page-hero-title">Unsere<br>Referenzen</h1>
+      <p class="page-hero-sub">Jedes Projekt ist ein Versprechen. Hier sehen Sie, wie wir dieses Versprechen eingelöst haben – in Eschershausen und der gesamten Region Holzminden.</p>
+    </div>
+  </header>
+
+  <!-- REFERENZEN -->
+  <main style="padding: clamp(4rem, 8vh, 7rem) 0; background: var(--bg);">
+    <div class="container">
+
+      <!-- Filter Buttons -->
+      <div class="ref-filters fade-up" role="group" aria-label="Projekte filtern">
+        <button class="ref-filter-btn active" data-filter="all">Alle Projekte</button>
+        <button class="ref-filter-btn" data-filter="erdbau">Erdbau</button>
+        <button class="ref-filter-btn" data-filter="pflaster">Pflasterarbeiten</button>
+        <button class="ref-filter-btn" data-filter="gruenpflege">Grünpflege</button>
+        <button class="ref-filter-btn" data-filter="baumfaellung">Baumfällung</button>
+      </div>
+
+      <!-- Projekt-Grid -->
+      <!-- REPLACE: ref1.jpg–ref6.jpg – Ihre echten Projektfotos einfach in den /images/ Ordner -->
+      <div class="ref-page-grid fade-up delay-1">
+
+        <article class="ref-page-card" data-category="erdbau" role="article">
+          <div class="ref-page-img" style="background-image: url('images/ref1.jpg');" role="img" aria-label="Geländegestaltung Privatgrundstück"></div>
+          <div class="ref-page-body">
+            <div class="ref-page-cat">Erdbau</div>
+            <h3 class="ref-page-title">Geländegestaltung Privatgrundstück</h3>
+            <div class="ref-page-location">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              Eschershausen
+            </div>
+            <p class="ref-page-desc">Komplette Neugestaltung eines 800 m² Gartens mit Niveauausgleich, Aushub und Planierarbeiten als Vorbereitung für den Landschaftsbau.</p>
+          </div>
+        </article>
+
+        <article class="ref-page-card" data-category="pflaster" role="article">
+          <div class="ref-page-img" style="background-image: url('images/ref2.jpg');" role="img" aria-label="Einfahrt in Natursteinpflaster"></div>
+          <div class="ref-page-body">
+            <div class="ref-page-cat">Pflasterarbeiten</div>
+            <h3 class="ref-page-title">Einfahrt &amp; Terrasse in Naturstein</h3>
+            <div class="ref-page-location">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              Holzminden
+            </div>
+            <p class="ref-page-desc">120 m² Natursteinpflaster in Granit, inkl. Schottertragschicht, Randsteine und Entwässerungsrinne. Komplett inkl. Materiallieferung.</p>
+          </div>
+        </article>
+
+        <article class="ref-page-card" data-category="gruenpflege" role="article">
+          <div class="ref-page-img" style="background-image: url('images/ref3.jpg');" role="img" aria-label="Ganzjährige Grundstückspflege"></div>
+          <div class="ref-page-body">
+            <div class="ref-page-cat">Grünpflege</div>
+            <h3 class="ref-page-title">Ganzjährige Grundstückspflege</h3>
+            <div class="ref-page-location">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              Stadtoldendorf
+            </div>
+            <p class="ref-page-desc">Regelmäßige Rasenpflege, Heckenschnitt und Laubentsorgung für ein Mehrfamilienhaus mit 1.200 m² Außenfläche – seit 2024 im Jahresvertrag.</p>
+          </div>
+        </article>
+
+        <article class="ref-page-card" data-category="erdbau" role="article">
+          <div class="ref-page-img" style="background-image: url('images/ref4.jpg');" role="img" aria-label="Leitungsgraben für Neubau"></div>
+          <div class="ref-page-body">
+            <div class="ref-page-cat">Erdbau</div>
+            <h3 class="ref-page-title">Leitungsgraben für Neubau</h3>
+            <div class="ref-page-location">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              Eschershausen
+            </div>
+            <p class="ref-page-desc">Präziser Aushub eines 45 m langen Leitungsgrabens für Wasser- und Stromleitungen. Rückfüllung und Verdichtung nach Leitungsverlegung inklusive.</p>
+          </div>
+        </article>
+
+        <article class="ref-page-card" data-category="baumfaellung" role="article">
+          <div class="ref-page-img" style="background-image: url('images/ref5.jpg');" role="img" aria-label="Baumfällung und Wurzelentfernung"></div>
+          <div class="ref-page-body">
+            <div class="ref-page-cat">Baumfällung</div>
+            <h3 class="ref-page-title">Baumfällung &amp; Wurzelentfernung</h3>
+            <div class="ref-page-location">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              Bevern
+            </div>
+            <p class="ref-page-desc">Fällung von 3 alten Eichen (Stammumfang je über 1 m), inkl. Stubbenfräsung und Abtransport. Fläche anschließend komplett begrünungsfähig.</p>
+          </div>
+        </article>
+
+        <article class="ref-page-card" data-category="pflaster" role="article">
+          <div class="ref-page-img" style="background-image: url('images/ref6.jpg');" role="img" aria-label="Gartenweg in Betonsteinen"></div>
+          <div class="ref-page-body">
+            <div class="ref-page-cat">Pflasterarbeiten</div>
+            <h3 class="ref-page-title">Gartenweg in Betonsteinen</h3>
+            <div class="ref-page-location">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              Holzminden
+            </div>
+            <p class="ref-page-desc">32 m langer Gartenweg in 20 cm Betonpflaster, Schotter-Unterbau 30 cm, beidseitige Randeinfassung und abschließende Kiessand-Verfugung.</p>
+          </div>
+        </article>
+
+        <article class="ref-page-card" data-category="gruenpflege" role="article">
+          <div class="ref-page-img" style="background-image: url('images/ref1.jpg');" role="img" aria-label="Rollrasen Neuanlage"></div>
+          <div class="ref-page-body">
+            <div class="ref-page-cat">Grünpflege</div>
+            <h3 class="ref-page-title">Rollrasen-Neuanlage</h3>
+            <div class="ref-page-location">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              Stadtoldendorf
+            </div>
+            <p class="ref-page-desc">Neuanlage einer 350 m² Rasenfläche: Bodenaufbereitung, Fräsen, Bodensand und Verlegung von Rollrasen inkl. Erstbewässerung.</p>
+          </div>
+        </article>
+
+        <article class="ref-page-card" data-category="erdbau" role="article">
+          <div class="ref-page-img" style="background-image: url('images/ref4.jpg');" role="img" aria-label="Teichaushub Privatgarten"></div>
+          <div class="ref-page-body">
+            <div class="ref-page-cat">Erdbau</div>
+            <h3 class="ref-page-title">Teichaushub Privatgarten</h3>
+            <div class="ref-page-location">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              Eschershausen
+            </div>
+            <p class="ref-page-desc">Aushub eines 40 m² Gartenteichs mit gestuften Uferabschnitten bis 1,5 m Tiefe. Exakte Formgebung nach Kundenwunsch.</p>
+          </div>
+        </article>
+
+        <article class="ref-page-card" data-category="baumfaellung" role="article">
+          <div class="ref-page-img" style="background-image: url('images/ref5.jpg');" role="img" aria-label="Kronenrückschnitt Obstbäume"></div>
+          <div class="ref-page-body">
+            <div class="ref-page-cat">Baumfällung</div>
+            <h3 class="ref-page-title">Kronenrückschnitt &amp; Formschnitt</h3>
+            <div class="ref-page-location">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              Holzminden
+            </div>
+            <p class="ref-page-desc">Kronenrückschnitt an 8 alten Obstbäumen zur Revitalisierung, Entfernung von Totholz und Formgebung. Schnittgut komplett häckselt und abtransportiert.</p>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- Mehr Projekte Info -->
+      <div class="fade-up" style="text-align:center; margin-top: 4rem; padding: 3rem 2rem; background: var(--green-deep); border-radius: 8px;">
+        <span class="section-label" style="color: var(--amber);">Immer mehr wird es</span>
+        <h2 style="font-family: var(--font-hero); font-size: clamp(2rem, 4vw, 3rem); color: var(--white); margin-bottom: 1rem; letter-spacing: .02em;">Ihr Projekt könnte das nächste sein</h2>
+        <p style="color: rgba(255,255,255,.6); max-width: 520px; margin: 0 auto 2rem; line-height: 1.7;">Wir ergänzen diese Galerie regelmäßig mit neuen Projekten. Werden auch Sie Teil unserer Referenzen – fordern Sie jetzt Ihr kostenloses Angebot an.</p>
+        <a href="kontakt.html" class="btn btn-primary btn-lg">Projekt anfragen</a>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- CTA BAND -->
+  <section class="cta-band" aria-label="Angebot anfragen">
+    <div class="container">
+      <div class="cta-grid">
+        <div class="fade-up">
+          <h2 class="cta-title">Bereit für<br>Ihr Projekt?</h2>
+          <p class="cta-sub">Schildern Sie mir Ihr Vorhaben – ich erstelle Ihnen innerhalb von 24 Stunden ein unverbindliches Angebot.</p>
+        </div>
+        <div class="cta-actions fade-up delay-2">
+          <a href="kontakt.html" class="btn btn-primary btn-lg">Jetzt Angebot anfragen</a>
+          <div>
+            <span class="cta-phone-label">Direkt anrufen</span>
+            <a href="tel:+491737580997" class="cta-phone">
+              <svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" width="18" height="18"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.8a19.79 19.79 0 01-3.07-8.64A2 2 0 012.18 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 8.15a16 16 0 006.05 6.05l1.45-1.41a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+              +49 173 7580997
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer" aria-label="Seitenfuß">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <div class="footer-logo-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="18" height="18"><path d="M3 17l3-8 3 3 3-5 3 3 3-5v12H3z"/></svg>
+            </div>
+            <span class="footer-logo-name">Gartenservice Klingenhagen</span>
+          </div>
+          <p class="footer-tagline">Professionelle Erd- und Gartenarbeiten in Eschershausen und dem Landkreis Holzminden seit 2024.</p>
+        </div>
+        <div class="footer-col">
+          <div class="footer-col-title">Navigation</div>
+          <ul class="footer-links" role="list">
+            <li><a href="index.html" class="footer-link">Startseite</a></li>
+            <li><a href="leistungen.html" class="footer-link">Leistungen</a></li>
+            <li><a href="referenzen.html" class="footer-link">Referenzen</a></li>
+            <li><a href="ueber-uns.html" class="footer-link">Über uns</a></li>
+            <li><a href="kontakt.html" class="footer-link">Kontakt</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <div class="footer-col-title">Kategorien</div>
+          <ul class="footer-links" role="list">
+            <li><a href="leistungen.html#erdbau" class="footer-link">Erdbau</a></li>
+            <li><a href="leistungen.html#baggerarbeiten" class="footer-link">Baggerarbeiten</a></li>
+            <li><a href="leistungen.html#pflaster" class="footer-link">Pflasterarbeiten</a></li>
+            <li><a href="leistungen.html#baumfaellung" class="footer-link">Baumfällungen</a></li>
+            <li><a href="leistungen.html#gruenpflege" class="footer-link">Grünpflege</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <div class="footer-col-title">Kontakt</div>
+          <address style="font-style:normal;">
+            <div class="footer-contact-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" width="15" height="15"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span>Schillerstraße 8, 37632 Eschershausen</span>
+            </div>
+            <div class="footer-contact-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" width="15" height="15"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.8a19.79 19.79 0 01-3.07-8.64A2 2 0 012.18 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 8.15a16 16 0 006.05 6.05l1.45-1.41a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+              <a href="tel:+491737580997">+49 173 7580997</a>
+            </div>
+            <div class="footer-contact-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" width="15" height="15"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              <a href="mailto:info@gs-klingenhagen.de">info@gs-klingenhagen.de</a>
+            </div>
+          </address>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span class="footer-copy">&copy; 2024 Gartenservice Klingenhagen &ndash; Robin Klingenhagen</span>
+        <nav class="footer-legal" aria-label="Rechtliches">
+          <a href="#">Impressum</a>
+          <a href="#">Datenschutz</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
