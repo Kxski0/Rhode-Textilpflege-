@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#C96F28"/>
+  <rect x="96" y="128" width="320" height="288" rx="24" fill="white"/>
+  <rect x="96" y="128" width="320" height="72" rx="24" fill="#E8924A"/>
+  <rect x="96" y="176" width="320" height="24" fill="#E8924A"/>
+  <text x="256" y="183" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="36" fill="white">HABITS</text>
+  <rect x="124" y="228" width="144" height="16" rx="8" fill="#F5C49A"/>
+  <polyline points="296,222 312,242 344,212" stroke="#2E7D32" stroke-width="14" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="124" y="278" width="144" height="16" rx="8" fill="#F5C49A"/>
+  <polyline points="296,272 312,292 344,262" stroke="#2E7D32" stroke-width="14" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="124" y="328" width="144" height="16" rx="8" fill="#F5C49A"/>
+  <rect x="288" y="316" width="56" height="40" rx="8" fill="#F5C49A" opacity="0.5"/>
+  <rect x="124" y="378" width="144" height="16" rx="8" fill="#F5C49A"/>
+  <polyline points="296,372 312,392 344,362" stroke="#2E7D32" stroke-width="14" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

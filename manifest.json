@@ -1,0 +1,25 @@
+{
+  "name": "Habit Tracker",
+  "short_name": "Habits",
+  "description": "Tägliche Gewohnheiten und Ziele verfolgen",
+  "start_url": "./habit-tracker.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FDF0E4",
+  "theme_color": "#C96F28",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-maskable.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
